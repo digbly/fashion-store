@@ -1,0 +1,130 @@
+@import "tailwindcss" source(none);
+@source "../views/frontend";
+@source "../views/errors";
+
+[x-cloak] {
+    display: none !important;
+}
+
+@theme {
+    --font-sans: "Be Vietnam Pro", ui-sans-serif, system-ui, sans-serif;
+    --font-display: "Fraunces Variable", ui-serif, Georgia, serif;
+    --color-ink: #191512;
+    --color-paper: #f7f3ee;
+    --color-sand: #e9e1d5;
+    --color-stone: #6e655c;
+    --color-line: #dcd3c6;
+    --color-clay: #9a4327;
+    --color-clay-dark: #6f2e1a;
+}
+
+@layer base {
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        @apply bg-paper text-ink font-sans antialiased;
+    }
+
+    :focus-visible {
+        outline: 2px solid var(--color-clay);
+        outline-offset: 2px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        html {
+            scroll-behavior: auto;
+        }
+
+        *,
+        *::before,
+        *::after {
+            animation-duration: 0.01ms !important;
+            transition-duration: 0.01ms !important;
+        }
+    }
+}
+
+@layer components {
+    .shell {
+        @apply mx-auto w-full max-w-[1400px] px-4 sm:px-8;
+    }
+
+    .display {
+        @apply font-display font-normal tracking-tight;
+    }
+
+    .eyebrow {
+        @apply text-[11px] font-semibold uppercase tracking-[0.28em] text-clay;
+    }
+
+    .btn {
+        @apply inline-flex cursor-pointer items-center justify-center gap-2 border border-ink px-7 py-3.5 text-[11px] font-semibold uppercase tracking-[0.2em] transition-colors disabled:cursor-not-allowed disabled:opacity-40;
+    }
+
+    .btn-dark {
+        @apply bg-ink text-paper hover:border-clay hover:bg-clay;
+    }
+
+    .btn-line {
+        @apply text-ink hover:bg-ink hover:text-paper;
+    }
+
+    .btn-light {
+        @apply border-white bg-white text-ink hover:border-clay hover:bg-clay hover:text-white;
+    }
+
+    .field {
+        @apply w-full border border-line bg-white/70 px-3.5 py-3 text-sm text-ink placeholder:text-stone/70 focus:border-ink focus:outline-none;
+    }
+
+    .field-label {
+        @apply mb-1.5 block text-[11px] font-semibold uppercase tracking-[0.18em] text-stone;
+    }
+
+    .link-underline {
+        @apply border-b border-current pb-0.5 transition-colors hover:text-clay;
+    }
+
+    .article-content {
+        @apply text-[15px] leading-8 text-ink/80;
+    }
+
+    .article-content > * + * {
+        @apply mt-5;
+    }
+
+    .article-content h2 {
+        @apply mt-10 font-display text-3xl text-ink;
+    }
+
+    .article-content h3 {
+        @apply mt-8 font-display text-2xl text-ink;
+    }
+
+    .article-content a {
+        @apply text-clay underline underline-offset-2;
+    }
+
+    .article-content ul {
+        @apply list-disc space-y-1 pl-6;
+    }
+
+    .article-content ol {
+        @apply list-decimal space-y-1 pl-6;
+    }
+
+    .article-content blockquote {
+        @apply border-l-2 border-clay pl-5 font-display text-xl italic;
+    }
+
+    .article-content table {
+        @apply w-full border-collapse text-sm;
+    }
+
+    .article-content th,
+    .article-content td {
+        @apply border border-line px-3 py-2 text-left;
+    }
+}

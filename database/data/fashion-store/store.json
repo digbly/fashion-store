@@ -1,0 +1,4248 @@
+{
+  "languages": [
+    {
+      "code": "en",
+      "name": "English"
+    },
+    {
+      "code": "vi",
+      "name": "Tiếng Việt"
+    }
+  ],
+  "settings": {
+    "sitename": "Fashion Store",
+    "multiple_language": "prefix",
+    "language": "en",
+    "ecommerce_base_currency": "USD",
+    "translations": {
+      "en": {
+        "title": "Fashion Store",
+        "description": "Considered clothing, shoes and bags in warm tones and honest fabrics."
+      },
+      "vi": {
+        "title": "Fashion Store",
+        "description": "Quần áo, giày và túi được chăm chút với gam màu ấm và chất liệu chân thật."
+      }
+    }
+  },
+  "theme_settings": {
+    "hero_cta_url": "/collections/all",
+    "lookbook_url": "/collections/outerwear",
+    "story_url": "/about",
+    "phone": "+1 (555) 010-2400",
+    "email": "hello@example.com",
+    "address": "24 Sample Lane, Demo City",
+    "opening_hours": "10:00 – 20:00",
+    "store_country": "US",
+    "social_instagram": "https://www.instagram.com/",
+    "social_facebook": "https://www.facebook.com/",
+    "social_pinterest": "https://www.pinterest.com/"
+  },
+  "theme_images": {
+    "hero_image": "editorial/hero-left.jpg",
+    "hero_image_secondary": "editorial/hero-right.jpg",
+    "lookbook_image_1": "editorial/lookbook-1.jpg",
+    "lookbook_image_2": "editorial/lookbook-2.jpg",
+    "lookbook_image_3": "editorial/lookbook-3.jpg",
+    "story_image": "editorial/story.jpg"
+  },
+  "categories": [
+    {
+      "slug": "women",
+      "parent": null,
+      "position": 0,
+      "translations": {
+        "en": {
+          "name": "Women",
+          "slug": "women",
+          "description": "Dresses, tops and knitwear with an easy shape."
+        },
+        "vi": {
+          "name": "Nữ",
+          "slug": "women",
+          "description": "Đầm, áo và đồ len với phom dáng thoải mái."
+        }
+      }
+    },
+    {
+      "slug": "dresses",
+      "parent": "women",
+      "position": 1,
+      "translations": {
+        "en": {
+          "name": "Dresses",
+          "slug": "dresses",
+          "description": "Printed midis and everyday tea dresses."
+        },
+        "vi": {
+          "name": "Đầm",
+          "slug": "dresses",
+          "description": "Đầm midi hoa và đầm dạo phố."
+        }
+      }
+    },
+    {
+      "slug": "tops",
+      "parent": "women",
+      "position": 2,
+      "translations": {
+        "en": {
+          "name": "Tops & blouses",
+          "slug": "tops",
+          "description": "Shells, blouses and soft tees."
+        },
+        "vi": {
+          "name": "Áo kiểu",
+          "slug": "tops",
+          "description": "Áo sát nách, sơ mi nữ và áo thun mềm."
+        }
+      }
+    },
+    {
+      "slug": "men",
+      "parent": null,
+      "position": 3,
+      "translations": {
+        "en": {
+          "name": "Men",
+          "slug": "men",
+          "description": "Tailoring and relaxed weekend staples."
+        },
+        "vi": {
+          "name": "Nam",
+          "slug": "men",
+          "description": "Đồ may đo và trang phục cuối tuần."
+        }
+      }
+    },
+    {
+      "slug": "knitwear",
+      "parent": null,
+      "position": 4,
+      "translations": {
+        "en": {
+          "name": "Knitwear",
+          "slug": "knitwear",
+          "description": "Ribs, cables and layers for cool mornings."
+        },
+        "vi": {
+          "name": "Đồ len",
+          "slug": "knitwear",
+          "description": "Len gân, len thừng và các lớp áo cho ngày se lạnh."
+        }
+      }
+    },
+    {
+      "slug": "outerwear",
+      "parent": null,
+      "position": 5,
+      "translations": {
+        "en": {
+          "name": "Outerwear",
+          "slug": "outerwear",
+          "description": "Coats and jackets for changing weather."
+        },
+        "vi": {
+          "name": "Áo khoác",
+          "slug": "outerwear",
+          "description": "Áo khoác cho thời tiết giao mùa."
+        }
+      }
+    },
+    {
+      "slug": "shoes",
+      "parent": null,
+      "position": 6,
+      "translations": {
+        "en": {
+          "name": "Shoes",
+          "slug": "shoes",
+          "description": "Boots, brogues and canvas."
+        },
+        "vi": {
+          "name": "Giày",
+          "slug": "shoes",
+          "description": "Bốt, giày da và giày vải."
+        }
+      }
+    },
+    {
+      "slug": "bags",
+      "parent": null,
+      "position": 7,
+      "translations": {
+        "en": {
+          "name": "Bags",
+          "slug": "bags",
+          "description": "Totes, duffels and backpacks."
+        },
+        "vi": {
+          "name": "Túi",
+          "slug": "bags",
+          "description": "Túi tote, túi du lịch và balo."
+        }
+      }
+    }
+  ],
+  "products": [
+    {
+      "slug": "blossom-midi-dress",
+      "brand": "Studio",
+      "categories": [
+        "women",
+        "dresses"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "values": [
+            "Blush"
+          ],
+          "translations": {
+            "vi": {
+              "name": "Màu",
+              "values": [
+                "Hồng phấn"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ],
+          "translations": {
+            "vi": {
+              "name": "Kích cỡ",
+              "values": [
+                "XS",
+                "S",
+                "M",
+                "L",
+                "XL"
+              ]
+            }
+          }
+        }
+      ],
+      "variants": [
+        {
+          "sku": "FS-01-BLU-XS",
+          "options": {
+            "Color": "Blush",
+            "Size": "XS"
+          },
+          "price": 12800,
+          "compare_at_price": null,
+          "stock": 0,
+          "position": 0
+        },
+        {
+          "sku": "FS-01-BLU-S",
+          "options": {
+            "Color": "Blush",
+            "Size": "S"
+          },
+          "price": 12800,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 1
+        },
+        {
+          "sku": "FS-01-BLU-M",
+          "options": {
+            "Color": "Blush",
+            "Size": "M"
+          },
+          "price": 12800,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 2
+        },
+        {
+          "sku": "FS-01-BLU-L",
+          "options": {
+            "Color": "Blush",
+            "Size": "L"
+          },
+          "price": 12800,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 3
+        },
+        {
+          "sku": "FS-01-BLU-XL",
+          "options": {
+            "Color": "Blush",
+            "Size": "XL"
+          },
+          "price": 12800,
+          "compare_at_price": null,
+          "stock": 3,
+          "position": 4
+        }
+      ],
+      "images": [
+        "products/blossom-midi-dress.jpg"
+      ],
+      "translations": {
+        "en": {
+          "name": "Blossom Print Midi Dress",
+          "slug": "blossom-midi-dress",
+          "description": "A sheer floral midi that moves with every step.",
+          "content": "<p>A sheer floral midi that moves with every step.</p><h3>Fabric & fit</h3><ul><li>Recycled chiffon with a soft slip lining.</li><li>True to size. Follow the care label.</li></ul>"
+        },
+        "vi": {
+          "name": "Đầm midi in hoa",
+          "slug": "blossom-midi-dress",
+          "description": "Đầm midi voan hoa bay nhẹ theo từng bước chân.",
+          "content": "<p>Đầm midi voan hoa bay nhẹ theo từng bước chân.</p><h3>Chất liệu & phom dáng</h3><ul><li>Voan tái chế, có lớp lót mềm.</li><li>Đúng cỡ. Giặt theo hướng dẫn trên nhãn.</li></ul>"
+        }
+      }
+    },
+    {
+      "slug": "ditsy-tea-dress",
+      "brand": "Weekend",
+      "categories": [
+        "women",
+        "dresses"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "values": [
+            "Navy"
+          ],
+          "translations": {
+            "vi": {
+              "name": "Màu",
+              "values": [
+                "Xanh navy"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ],
+          "translations": {
+            "vi": {
+              "name": "Kích cỡ",
+              "values": [
+                "XS",
+                "S",
+                "M",
+                "L",
+                "XL"
+              ]
+            }
+          }
+        }
+      ],
+      "variants": [
+        {
+          "sku": "FS-02-NAV-XS",
+          "options": {
+            "Color": "Navy",
+            "Size": "XS"
+          },
+          "price": 8900,
+          "compare_at_price": 11800,
+          "stock": 14,
+          "position": 0
+        },
+        {
+          "sku": "FS-02-NAV-S",
+          "options": {
+            "Color": "Navy",
+            "Size": "S"
+          },
+          "price": 8900,
+          "compare_at_price": 11800,
+          "stock": 14,
+          "position": 1
+        },
+        {
+          "sku": "FS-02-NAV-M",
+          "options": {
+            "Color": "Navy",
+            "Size": "M"
+          },
+          "price": 8900,
+          "compare_at_price": 11800,
+          "stock": 14,
+          "position": 2
+        },
+        {
+          "sku": "FS-02-NAV-L",
+          "options": {
+            "Color": "Navy",
+            "Size": "L"
+          },
+          "price": 8900,
+          "compare_at_price": 11800,
+          "stock": 14,
+          "position": 3
+        },
+        {
+          "sku": "FS-02-NAV-XL",
+          "options": {
+            "Color": "Navy",
+            "Size": "XL"
+          },
+          "price": 8900,
+          "compare_at_price": 11800,
+          "stock": 3,
+          "position": 4
+        }
+      ],
+      "images": [
+        "products/ditsy-tea-dress.jpg"
+      ],
+      "translations": {
+        "en": {
+          "name": "Ditsy Tea Dress",
+          "slug": "ditsy-tea-dress",
+          "description": "A fitted waist, short sleeves and a small-scale print.",
+          "content": "<p>A fitted waist, short sleeves and a small-scale print.</p><h3>Fabric & fit</h3><ul><li>Lightweight viscose.</li><li>True to size. Follow the care label.</li></ul>"
+        },
+        "vi": {
+          "name": "Đầm hoa nhí",
+          "slug": "ditsy-tea-dress",
+          "description": "Eo ôm, tay ngắn và họa tiết hoa nhí.",
+          "content": "<p>Eo ôm, tay ngắn và họa tiết hoa nhí.</p><h3>Chất liệu & phom dáng</h3><ul><li>Vải viscose nhẹ.</li><li>Đúng cỡ. Giặt theo hướng dẫn trên nhãn.</li></ul>"
+        }
+      }
+    },
+    {
+      "slug": "black-drape-cami",
+      "brand": "Studio",
+      "categories": [
+        "women",
+        "tops"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "values": [
+            "Black"
+          ],
+          "translations": {
+            "vi": {
+              "name": "Màu",
+              "values": [
+                "Đen"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ],
+          "translations": {
+            "vi": {
+              "name": "Kích cỡ",
+              "values": [
+                "XS",
+                "S",
+                "M",
+                "L",
+                "XL"
+              ]
+            }
+          }
+        }
+      ],
+      "variants": [
+        {
+          "sku": "FS-03-BLA-XS",
+          "options": {
+            "Color": "Black",
+            "Size": "XS"
+          },
+          "price": 4900,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 0
+        },
+        {
+          "sku": "FS-03-BLA-S",
+          "options": {
+            "Color": "Black",
+            "Size": "S"
+          },
+          "price": 4900,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 1
+        },
+        {
+          "sku": "FS-03-BLA-M",
+          "options": {
+            "Color": "Black",
+            "Size": "M"
+          },
+          "price": 4900,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 2
+        },
+        {
+          "sku": "FS-03-BLA-L",
+          "options": {
+            "Color": "Black",
+            "Size": "L"
+          },
+          "price": 4900,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 3
+        },
+        {
+          "sku": "FS-03-BLA-XL",
+          "options": {
+            "Color": "Black",
+            "Size": "XL"
+          },
+          "price": 4900,
+          "compare_at_price": null,
+          "stock": 3,
+          "position": 4
+        }
+      ],
+      "images": [
+        "products/black-drape-cami.jpg"
+      ],
+      "translations": {
+        "en": {
+          "name": "Draped Tie-Neck Cami",
+          "slug": "black-drape-cami",
+          "description": "A fluid cami with a slim tie at the neck.",
+          "content": "<p>A fluid cami with a slim tie at the neck.</p><h3>Fabric & fit</h3><ul><li>Washable satin.</li><li>True to size. Follow the care label.</li></ul>"
+        },
+        "vi": {
+          "name": "Áo hai dây thắt cổ",
+          "slug": "black-drape-cami",
+          "description": "Áo rũ mềm với dây thắt mảnh ở cổ.",
+          "content": "<p>Áo rũ mềm với dây thắt mảnh ở cổ.</p><h3>Chất liệu & phom dáng</h3><ul><li>Lụa satin giặt được.</li><li>Đúng cỡ. Giặt theo hướng dẫn trên nhãn.</li></ul>"
+        }
+      }
+    },
+    {
+      "slug": "cobalt-shell-top",
+      "brand": "Studio",
+      "categories": [
+        "women",
+        "tops"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "values": [
+            "Blue"
+          ],
+          "translations": {
+            "vi": {
+              "name": "Màu",
+              "values": [
+                "Xanh dương"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ],
+          "translations": {
+            "vi": {
+              "name": "Kích cỡ",
+              "values": [
+                "XS",
+                "S",
+                "M",
+                "L",
+                "XL"
+              ]
+            }
+          }
+        }
+      ],
+      "variants": [
+        {
+          "sku": "FS-04-BLU-XS",
+          "options": {
+            "Color": "Blue",
+            "Size": "XS"
+          },
+          "price": 5400,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 0
+        },
+        {
+          "sku": "FS-04-BLU-S",
+          "options": {
+            "Color": "Blue",
+            "Size": "S"
+          },
+          "price": 5400,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 1
+        },
+        {
+          "sku": "FS-04-BLU-M",
+          "options": {
+            "Color": "Blue",
+            "Size": "M"
+          },
+          "price": 5400,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 2
+        },
+        {
+          "sku": "FS-04-BLU-L",
+          "options": {
+            "Color": "Blue",
+            "Size": "L"
+          },
+          "price": 5400,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 3
+        },
+        {
+          "sku": "FS-04-BLU-XL",
+          "options": {
+            "Color": "Blue",
+            "Size": "XL"
+          },
+          "price": 5400,
+          "compare_at_price": null,
+          "stock": 3,
+          "position": 4
+        }
+      ],
+      "images": [
+        "products/cobalt-shell-top.jpg"
+      ],
+      "translations": {
+        "en": {
+          "name": "Cobalt Shell Top",
+          "slug": "cobalt-shell-top",
+          "description": "A clean sleeveless top in a saturated blue.",
+          "content": "<p>A clean sleeveless top in a saturated blue.</p><h3>Fabric & fit</h3><ul><li>Stretch crepe.</li><li>True to size. Follow the care label.</li></ul>"
+        },
+        "vi": {
+          "name": "Áo sát nách xanh coban",
+          "slug": "cobalt-shell-top",
+          "description": "Áo sát nách tối giản với sắc xanh đậm.",
+          "content": "<p>Áo sát nách tối giản với sắc xanh đậm.</p><h3>Chất liệu & phom dáng</h3><ul><li>Vải crepe co giãn.</li><li>Đúng cỡ. Giặt theo hướng dẫn trên nhãn.</li></ul>"
+        }
+      }
+    },
+    {
+      "slug": "ivory-ruffle-blouse",
+      "brand": "Weekend",
+      "categories": [
+        "women",
+        "tops"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "values": [
+            "Ivory",
+            "White"
+          ],
+          "translations": {
+            "vi": {
+              "name": "Màu",
+              "values": [
+                "Trắng ngà",
+                "Trắng"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ],
+          "translations": {
+            "vi": {
+              "name": "Kích cỡ",
+              "values": [
+                "XS",
+                "S",
+                "M",
+                "L",
+                "XL"
+              ]
+            }
+          }
+        }
+      ],
+      "variants": [
+        {
+          "sku": "FS-05-IVO-XS",
+          "options": {
+            "Color": "Ivory",
+            "Size": "XS"
+          },
+          "price": 6900,
+          "compare_at_price": 8600,
+          "stock": 14,
+          "position": 0
+        },
+        {
+          "sku": "FS-05-IVO-S",
+          "options": {
+            "Color": "Ivory",
+            "Size": "S"
+          },
+          "price": 6900,
+          "compare_at_price": 8600,
+          "stock": 14,
+          "position": 1
+        },
+        {
+          "sku": "FS-05-IVO-M",
+          "options": {
+            "Color": "Ivory",
+            "Size": "M"
+          },
+          "price": 6900,
+          "compare_at_price": 8600,
+          "stock": 14,
+          "position": 2
+        },
+        {
+          "sku": "FS-05-IVO-L",
+          "options": {
+            "Color": "Ivory",
+            "Size": "L"
+          },
+          "price": 6900,
+          "compare_at_price": 8600,
+          "stock": 14,
+          "position": 3
+        },
+        {
+          "sku": "FS-05-IVO-XL",
+          "options": {
+            "Color": "Ivory",
+            "Size": "XL"
+          },
+          "price": 6900,
+          "compare_at_price": 8600,
+          "stock": 3,
+          "position": 4
+        },
+        {
+          "sku": "FS-05-WHI-XS",
+          "options": {
+            "Color": "White",
+            "Size": "XS"
+          },
+          "price": 6900,
+          "compare_at_price": 8600,
+          "stock": 14,
+          "position": 5
+        },
+        {
+          "sku": "FS-05-WHI-S",
+          "options": {
+            "Color": "White",
+            "Size": "S"
+          },
+          "price": 6900,
+          "compare_at_price": 8600,
+          "stock": 14,
+          "position": 6
+        },
+        {
+          "sku": "FS-05-WHI-M",
+          "options": {
+            "Color": "White",
+            "Size": "M"
+          },
+          "price": 6900,
+          "compare_at_price": 8600,
+          "stock": 14,
+          "position": 7
+        },
+        {
+          "sku": "FS-05-WHI-L",
+          "options": {
+            "Color": "White",
+            "Size": "L"
+          },
+          "price": 6900,
+          "compare_at_price": 8600,
+          "stock": 14,
+          "position": 8
+        },
+        {
+          "sku": "FS-05-WHI-XL",
+          "options": {
+            "Color": "White",
+            "Size": "XL"
+          },
+          "price": 6900,
+          "compare_at_price": 8600,
+          "stock": 3,
+          "position": 9
+        }
+      ],
+      "images": [
+        "products/ivory-ruffle-blouse.jpg",
+        "products/ivory-ruffle-blouse-2.jpg"
+      ],
+      "translations": {
+        "en": {
+          "name": "Ivory Ruffle-Sleeve Blouse",
+          "slug": "ivory-ruffle-blouse",
+          "description": "Gathered sleeves and a high, neat neckline.",
+          "content": "<p>Gathered sleeves and a high, neat neckline.</p><h3>Fabric & fit</h3><ul><li>Organic cotton voile.</li><li>True to size. Follow the care label.</li></ul>"
+        },
+        "vi": {
+          "name": "Áo tay bồng trắng ngà",
+          "slug": "ivory-ruffle-blouse",
+          "description": "Tay nhún bồng và cổ cao gọn gàng.",
+          "content": "<p>Tay nhún bồng và cổ cao gọn gàng.</p><h3>Chất liệu & phom dáng</h3><ul><li>Cotton voile hữu cơ.</li><li>Đúng cỡ. Giặt theo hướng dẫn trên nhãn.</li></ul>"
+        }
+      }
+    },
+    {
+      "slug": "blush-rib-knit",
+      "brand": "Studio",
+      "categories": [
+        "women",
+        "knitwear"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "values": [
+            "Blush",
+            "Ivory"
+          ],
+          "translations": {
+            "vi": {
+              "name": "Màu",
+              "values": [
+                "Hồng phấn",
+                "Trắng ngà"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ],
+          "translations": {
+            "vi": {
+              "name": "Kích cỡ",
+              "values": [
+                "XS",
+                "S",
+                "M",
+                "L",
+                "XL"
+              ]
+            }
+          }
+        }
+      ],
+      "variants": [
+        {
+          "sku": "FS-06-BLU-XS",
+          "options": {
+            "Color": "Blush",
+            "Size": "XS"
+          },
+          "price": 7600,
+          "compare_at_price": null,
+          "stock": 0,
+          "position": 0
+        },
+        {
+          "sku": "FS-06-BLU-S",
+          "options": {
+            "Color": "Blush",
+            "Size": "S"
+          },
+          "price": 7600,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 1
+        },
+        {
+          "sku": "FS-06-BLU-M",
+          "options": {
+            "Color": "Blush",
+            "Size": "M"
+          },
+          "price": 7600,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 2
+        },
+        {
+          "sku": "FS-06-BLU-L",
+          "options": {
+            "Color": "Blush",
+            "Size": "L"
+          },
+          "price": 7600,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 3
+        },
+        {
+          "sku": "FS-06-BLU-XL",
+          "options": {
+            "Color": "Blush",
+            "Size": "XL"
+          },
+          "price": 7600,
+          "compare_at_price": null,
+          "stock": 3,
+          "position": 4
+        },
+        {
+          "sku": "FS-06-IVO-XS",
+          "options": {
+            "Color": "Ivory",
+            "Size": "XS"
+          },
+          "price": 7600,
+          "compare_at_price": null,
+          "stock": 0,
+          "position": 5
+        },
+        {
+          "sku": "FS-06-IVO-S",
+          "options": {
+            "Color": "Ivory",
+            "Size": "S"
+          },
+          "price": 7600,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 6
+        },
+        {
+          "sku": "FS-06-IVO-M",
+          "options": {
+            "Color": "Ivory",
+            "Size": "M"
+          },
+          "price": 7600,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 7
+        },
+        {
+          "sku": "FS-06-IVO-L",
+          "options": {
+            "Color": "Ivory",
+            "Size": "L"
+          },
+          "price": 7600,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 8
+        },
+        {
+          "sku": "FS-06-IVO-XL",
+          "options": {
+            "Color": "Ivory",
+            "Size": "XL"
+          },
+          "price": 7600,
+          "compare_at_price": null,
+          "stock": 3,
+          "position": 9
+        }
+      ],
+      "images": [
+        "products/blush-rib-knit.jpg"
+      ],
+      "translations": {
+        "en": {
+          "name": "Blush Rib Knit",
+          "slug": "blush-rib-knit",
+          "description": "A close-fitting rib that layers without bulk.",
+          "content": "<p>A close-fitting rib that layers without bulk.</p><h3>Fabric & fit</h3><ul><li>Cotton and modal.</li><li>True to size. Follow the care label.</li></ul>"
+        },
+        "vi": {
+          "name": "Áo len gân hồng phấn",
+          "slug": "blush-rib-knit",
+          "description": "Len gân ôm nhẹ, dễ phối lớp.",
+          "content": "<p>Len gân ôm nhẹ, dễ phối lớp.</p><h3>Chất liệu & phom dáng</h3><ul><li>Cotton pha modal.</li><li>Đúng cỡ. Giặt theo hướng dẫn trên nhãn.</li></ul>"
+        }
+      }
+    },
+    {
+      "slug": "mustard-crew-tee",
+      "brand": "Weekend",
+      "categories": [
+        "women",
+        "tops"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "values": [
+            "Mustard",
+            "White"
+          ],
+          "translations": {
+            "vi": {
+              "name": "Màu",
+              "values": [
+                "Vàng mù tạt",
+                "Trắng"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ],
+          "translations": {
+            "vi": {
+              "name": "Kích cỡ",
+              "values": [
+                "XS",
+                "S",
+                "M",
+                "L",
+                "XL"
+              ]
+            }
+          }
+        }
+      ],
+      "variants": [
+        {
+          "sku": "FS-07-MUS-XS",
+          "options": {
+            "Color": "Mustard",
+            "Size": "XS"
+          },
+          "price": 2900,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 0
+        },
+        {
+          "sku": "FS-07-MUS-S",
+          "options": {
+            "Color": "Mustard",
+            "Size": "S"
+          },
+          "price": 2900,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 1
+        },
+        {
+          "sku": "FS-07-MUS-M",
+          "options": {
+            "Color": "Mustard",
+            "Size": "M"
+          },
+          "price": 2900,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 2
+        },
+        {
+          "sku": "FS-07-MUS-L",
+          "options": {
+            "Color": "Mustard",
+            "Size": "L"
+          },
+          "price": 2900,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 3
+        },
+        {
+          "sku": "FS-07-MUS-XL",
+          "options": {
+            "Color": "Mustard",
+            "Size": "XL"
+          },
+          "price": 2900,
+          "compare_at_price": null,
+          "stock": 3,
+          "position": 4
+        },
+        {
+          "sku": "FS-07-WHI-XS",
+          "options": {
+            "Color": "White",
+            "Size": "XS"
+          },
+          "price": 2900,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 5
+        },
+        {
+          "sku": "FS-07-WHI-S",
+          "options": {
+            "Color": "White",
+            "Size": "S"
+          },
+          "price": 2900,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 6
+        },
+        {
+          "sku": "FS-07-WHI-M",
+          "options": {
+            "Color": "White",
+            "Size": "M"
+          },
+          "price": 2900,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 7
+        },
+        {
+          "sku": "FS-07-WHI-L",
+          "options": {
+            "Color": "White",
+            "Size": "L"
+          },
+          "price": 2900,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 8
+        },
+        {
+          "sku": "FS-07-WHI-XL",
+          "options": {
+            "Color": "White",
+            "Size": "XL"
+          },
+          "price": 2900,
+          "compare_at_price": null,
+          "stock": 3,
+          "position": 9
+        }
+      ],
+      "images": [
+        "products/mustard-crew-tee.jpg"
+      ],
+      "translations": {
+        "en": {
+          "name": "Mustard Crew Tee",
+          "slug": "mustard-crew-tee",
+          "description": "The everyday tee in a warm autumn tone.",
+          "content": "<p>The everyday tee in a warm autumn tone.</p><h3>Fabric & fit</h3><ul><li>Heavyweight organic cotton.</li><li>True to size. Follow the care label.</li></ul>"
+        },
+        "vi": {
+          "name": "Áo thun vàng mù tạt",
+          "slug": "mustard-crew-tee",
+          "description": "Áo thun hằng ngày với gam màu ấm.",
+          "content": "<p>Áo thun hằng ngày với gam màu ấm.</p><h3>Chất liệu & phom dáng</h3><ul><li>Cotton hữu cơ dày dặn.</li><li>Đúng cỡ. Giặt theo hướng dẫn trên nhãn.</li></ul>"
+        }
+      }
+    },
+    {
+      "slug": "crimson-v-knit",
+      "brand": "Studio",
+      "categories": [
+        "women",
+        "knitwear"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "values": [
+            "Red"
+          ],
+          "translations": {
+            "vi": {
+              "name": "Màu",
+              "values": [
+                "Đỏ"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ],
+          "translations": {
+            "vi": {
+              "name": "Kích cỡ",
+              "values": [
+                "XS",
+                "S",
+                "M",
+                "L",
+                "XL"
+              ]
+            }
+          }
+        }
+      ],
+      "variants": [
+        {
+          "sku": "FS-08-RED-XS",
+          "options": {
+            "Color": "Red",
+            "Size": "XS"
+          },
+          "price": 8200,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 0
+        },
+        {
+          "sku": "FS-08-RED-S",
+          "options": {
+            "Color": "Red",
+            "Size": "S"
+          },
+          "price": 8200,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 1
+        },
+        {
+          "sku": "FS-08-RED-M",
+          "options": {
+            "Color": "Red",
+            "Size": "M"
+          },
+          "price": 8200,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 2
+        },
+        {
+          "sku": "FS-08-RED-L",
+          "options": {
+            "Color": "Red",
+            "Size": "L"
+          },
+          "price": 8200,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 3
+        },
+        {
+          "sku": "FS-08-RED-XL",
+          "options": {
+            "Color": "Red",
+            "Size": "XL"
+          },
+          "price": 8200,
+          "compare_at_price": null,
+          "stock": 3,
+          "position": 4
+        }
+      ],
+      "images": [
+        "products/crimson-v-knit.jpg"
+      ],
+      "translations": {
+        "en": {
+          "name": "Crimson V-Neck Knit",
+          "slug": "crimson-v-knit",
+          "description": "A bold V-neck knit with dropped shoulders.",
+          "content": "<p>A bold V-neck knit with dropped shoulders.</p><h3>Fabric & fit</h3><ul><li>Wool blend.</li><li>True to size. Follow the care label.</li></ul>"
+        },
+        "vi": {
+          "name": "Áo len cổ V đỏ",
+          "slug": "crimson-v-knit",
+          "description": "Áo len cổ V nổi bật, vai rơi.",
+          "content": "<p>Áo len cổ V nổi bật, vai rơi.</p><h3>Chất liệu & phom dáng</h3><ul><li>Len pha.</li><li>Đúng cỡ. Giặt theo hướng dẫn trên nhãn.</li></ul>"
+        }
+      }
+    },
+    {
+      "slug": "striped-wool-sweater",
+      "brand": "Weekend",
+      "categories": [
+        "women",
+        "knitwear"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "values": [
+            "Brown"
+          ],
+          "translations": {
+            "vi": {
+              "name": "Màu",
+              "values": [
+                "Nâu"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ],
+          "translations": {
+            "vi": {
+              "name": "Kích cỡ",
+              "values": [
+                "XS",
+                "S",
+                "M",
+                "L",
+                "XL"
+              ]
+            }
+          }
+        }
+      ],
+      "variants": [
+        {
+          "sku": "FS-09-BRO-XS",
+          "options": {
+            "Color": "Brown",
+            "Size": "XS"
+          },
+          "price": 9400,
+          "compare_at_price": 12500,
+          "stock": 14,
+          "position": 0
+        },
+        {
+          "sku": "FS-09-BRO-S",
+          "options": {
+            "Color": "Brown",
+            "Size": "S"
+          },
+          "price": 9400,
+          "compare_at_price": 12500,
+          "stock": 14,
+          "position": 1
+        },
+        {
+          "sku": "FS-09-BRO-M",
+          "options": {
+            "Color": "Brown",
+            "Size": "M"
+          },
+          "price": 9400,
+          "compare_at_price": 12500,
+          "stock": 14,
+          "position": 2
+        },
+        {
+          "sku": "FS-09-BRO-L",
+          "options": {
+            "Color": "Brown",
+            "Size": "L"
+          },
+          "price": 9400,
+          "compare_at_price": 12500,
+          "stock": 14,
+          "position": 3
+        },
+        {
+          "sku": "FS-09-BRO-XL",
+          "options": {
+            "Color": "Brown",
+            "Size": "XL"
+          },
+          "price": 9400,
+          "compare_at_price": 12500,
+          "stock": 3,
+          "position": 4
+        }
+      ],
+      "images": [
+        "products/striped-wool-sweater.jpg"
+      ],
+      "translations": {
+        "en": {
+          "name": "Ridge Stripe Sweater",
+          "slug": "striped-wool-sweater",
+          "description": "Broad stripes and a roomy body.",
+          "content": "<p>Broad stripes and a roomy body.</p><h3>Fabric & fit</h3><ul><li>Lambswool blend.</li><li>True to size. Follow the care label.</li></ul>"
+        },
+        "vi": {
+          "name": "Áo len kẻ ngang",
+          "slug": "striped-wool-sweater",
+          "description": "Kẻ bản to, phom rộng thoải mái.",
+          "content": "<p>Kẻ bản to, phom rộng thoải mái.</p><h3>Chất liệu & phom dáng</h3><ul><li>Len cừu pha.</li><li>Đúng cỡ. Giặt theo hướng dẫn trên nhãn.</li></ul>"
+        }
+      }
+    },
+    {
+      "slug": "rose-longline-coat",
+      "brand": "Atelier",
+      "categories": [
+        "women",
+        "outerwear"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "values": [
+            "Rose"
+          ],
+          "translations": {
+            "vi": {
+              "name": "Màu",
+              "values": [
+                "Hồng đất"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ],
+          "translations": {
+            "vi": {
+              "name": "Kích cỡ",
+              "values": [
+                "XS",
+                "S",
+                "M",
+                "L",
+                "XL"
+              ]
+            }
+          }
+        }
+      ],
+      "variants": [
+        {
+          "sku": "FS-10-ROS-XS",
+          "options": {
+            "Color": "Rose",
+            "Size": "XS"
+          },
+          "price": 21800,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 0
+        },
+        {
+          "sku": "FS-10-ROS-S",
+          "options": {
+            "Color": "Rose",
+            "Size": "S"
+          },
+          "price": 21800,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 1
+        },
+        {
+          "sku": "FS-10-ROS-M",
+          "options": {
+            "Color": "Rose",
+            "Size": "M"
+          },
+          "price": 21800,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 2
+        },
+        {
+          "sku": "FS-10-ROS-L",
+          "options": {
+            "Color": "Rose",
+            "Size": "L"
+          },
+          "price": 21800,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 3
+        },
+        {
+          "sku": "FS-10-ROS-XL",
+          "options": {
+            "Color": "Rose",
+            "Size": "XL"
+          },
+          "price": 21800,
+          "compare_at_price": null,
+          "stock": 3,
+          "position": 4
+        }
+      ],
+      "images": [
+        "products/rose-longline-coat.jpg"
+      ],
+      "translations": {
+        "en": {
+          "name": "Rose Longline Coat",
+          "slug": "rose-longline-coat",
+          "description": "A belted coat cut long for colourful winters.",
+          "content": "<p>A belted coat cut long for colourful winters.</p><h3>Fabric & fit</h3><ul><li>Double-faced wool blend.</li><li>True to size. Follow the care label.</li></ul>"
+        },
+        "vi": {
+          "name": "Măng tô dáng dài hồng đất",
+          "slug": "rose-longline-coat",
+          "description": "Măng tô thắt đai dáng dài cho mùa đông rực rỡ.",
+          "content": "<p>Măng tô thắt đai dáng dài cho mùa đông rực rỡ.</p><h3>Chất liệu & phom dáng</h3><ul><li>Dạ len hai mặt.</li><li>Đúng cỡ. Giặt theo hướng dẫn trên nhãn.</li></ul>"
+        }
+      }
+    },
+    {
+      "slug": "faux-shearling-jacket",
+      "brand": "Atelier",
+      "categories": [
+        "women",
+        "outerwear"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "values": [
+            "Tan"
+          ],
+          "translations": {
+            "vi": {
+              "name": "Màu",
+              "values": [
+                "Nâu bò"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ],
+          "translations": {
+            "vi": {
+              "name": "Kích cỡ",
+              "values": [
+                "XS",
+                "S",
+                "M",
+                "L",
+                "XL"
+              ]
+            }
+          }
+        }
+      ],
+      "variants": [
+        {
+          "sku": "FS-11-TAN-XS",
+          "options": {
+            "Color": "Tan",
+            "Size": "XS"
+          },
+          "price": 16500,
+          "compare_at_price": 19800,
+          "stock": 0,
+          "position": 0
+        },
+        {
+          "sku": "FS-11-TAN-S",
+          "options": {
+            "Color": "Tan",
+            "Size": "S"
+          },
+          "price": 16500,
+          "compare_at_price": 19800,
+          "stock": 14,
+          "position": 1
+        },
+        {
+          "sku": "FS-11-TAN-M",
+          "options": {
+            "Color": "Tan",
+            "Size": "M"
+          },
+          "price": 16500,
+          "compare_at_price": 19800,
+          "stock": 14,
+          "position": 2
+        },
+        {
+          "sku": "FS-11-TAN-L",
+          "options": {
+            "Color": "Tan",
+            "Size": "L"
+          },
+          "price": 16500,
+          "compare_at_price": 19800,
+          "stock": 14,
+          "position": 3
+        },
+        {
+          "sku": "FS-11-TAN-XL",
+          "options": {
+            "Color": "Tan",
+            "Size": "XL"
+          },
+          "price": 16500,
+          "compare_at_price": 19800,
+          "stock": 3,
+          "position": 4
+        }
+      ],
+      "images": [
+        "products/faux-shearling-jacket.jpg"
+      ],
+      "translations": {
+        "en": {
+          "name": "Faux Shearling Jacket",
+          "slug": "faux-shearling-jacket",
+          "description": "Plush collar and cuffs, cut to the hip.",
+          "content": "<p>Plush collar and cuffs, cut to the hip.</p><h3>Fabric & fit</h3><ul><li>Animal-free faux fur.</li><li>True to size. Follow the care label.</li></ul>"
+        },
+        "vi": {
+          "name": "Áo khoác lông nhân tạo",
+          "slug": "faux-shearling-jacket",
+          "description": "Cổ và cổ tay lông mềm, dài ngang hông.",
+          "content": "<p>Cổ và cổ tay lông mềm, dài ngang hông.</p><h3>Chất liệu & phom dáng</h3><ul><li>Lông nhân tạo, không dùng lông thú.</li><li>Đúng cỡ. Giặt theo hướng dẫn trên nhãn.</li></ul>"
+        }
+      }
+    },
+    {
+      "slug": "red-shell-jacket",
+      "brand": "Field",
+      "categories": [
+        "women",
+        "outerwear"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "values": [
+            "Red"
+          ],
+          "translations": {
+            "vi": {
+              "name": "Màu",
+              "values": [
+                "Đỏ"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ],
+          "translations": {
+            "vi": {
+              "name": "Kích cỡ",
+              "values": [
+                "XS",
+                "S",
+                "M",
+                "L",
+                "XL"
+              ]
+            }
+          }
+        }
+      ],
+      "variants": [
+        {
+          "sku": "FS-12-RED-XS",
+          "options": {
+            "Color": "Red",
+            "Size": "XS"
+          },
+          "price": 13900,
+          "compare_at_price": null,
+          "stock": 0,
+          "position": 0
+        },
+        {
+          "sku": "FS-12-RED-S",
+          "options": {
+            "Color": "Red",
+            "Size": "S"
+          },
+          "price": 13900,
+          "compare_at_price": null,
+          "stock": 0,
+          "position": 1
+        },
+        {
+          "sku": "FS-12-RED-M",
+          "options": {
+            "Color": "Red",
+            "Size": "M"
+          },
+          "price": 13900,
+          "compare_at_price": null,
+          "stock": 0,
+          "position": 2
+        },
+        {
+          "sku": "FS-12-RED-L",
+          "options": {
+            "Color": "Red",
+            "Size": "L"
+          },
+          "price": 13900,
+          "compare_at_price": null,
+          "stock": 0,
+          "position": 3
+        },
+        {
+          "sku": "FS-12-RED-XL",
+          "options": {
+            "Color": "Red",
+            "Size": "XL"
+          },
+          "price": 13900,
+          "compare_at_price": null,
+          "stock": 0,
+          "position": 4
+        }
+      ],
+      "images": [
+        "products/red-shell-jacket.jpg"
+      ],
+      "translations": {
+        "en": {
+          "name": "Storm Shell Jacket",
+          "slug": "red-shell-jacket",
+          "description": "A packable, water-resistant shell.",
+          "content": "<p>A packable, water-resistant shell.</p><h3>Fabric & fit</h3><ul><li>Recycled nylon.</li><li>True to size. Follow the care label.</li></ul>"
+        },
+        "vi": {
+          "name": "Áo khoác chống gió đỏ",
+          "slug": "red-shell-jacket",
+          "description": "Áo khoác gọn nhẹ, chống thấm nước.",
+          "content": "<p>Áo khoác gọn nhẹ, chống thấm nước.</p><h3>Chất liệu & phom dáng</h3><ul><li>Nylon tái chế.</li><li>Đúng cỡ. Giặt theo hướng dẫn trên nhãn.</li></ul>"
+        }
+      }
+    },
+    {
+      "slug": "yellow-hooded-parka",
+      "brand": "Field",
+      "categories": [
+        "men",
+        "outerwear"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "values": [
+            "Yellow"
+          ],
+          "translations": {
+            "vi": {
+              "name": "Màu",
+              "values": [
+                "Vàng"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Size",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ],
+          "translations": {
+            "vi": {
+              "name": "Kích cỡ",
+              "values": [
+                "S",
+                "M",
+                "L",
+                "XL"
+              ]
+            }
+          }
+        }
+      ],
+      "variants": [
+        {
+          "sku": "FS-13-YEL-S",
+          "options": {
+            "Color": "Yellow",
+            "Size": "S"
+          },
+          "price": 14900,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 0
+        },
+        {
+          "sku": "FS-13-YEL-M",
+          "options": {
+            "Color": "Yellow",
+            "Size": "M"
+          },
+          "price": 14900,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 1
+        },
+        {
+          "sku": "FS-13-YEL-L",
+          "options": {
+            "Color": "Yellow",
+            "Size": "L"
+          },
+          "price": 14900,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 2
+        },
+        {
+          "sku": "FS-13-YEL-XL",
+          "options": {
+            "Color": "Yellow",
+            "Size": "XL"
+          },
+          "price": 14900,
+          "compare_at_price": null,
+          "stock": 3,
+          "position": 3
+        }
+      ],
+      "images": [
+        "products/yellow-hooded-parka.jpg"
+      ],
+      "translations": {
+        "en": {
+          "name": "Signal Hooded Parka",
+          "slug": "yellow-hooded-parka",
+          "description": "Bright, roomy and ready for rain.",
+          "content": "<p>Bright, roomy and ready for rain.</p><h3>Fabric & fit</h3><ul><li>Coated recycled polyester.</li><li>True to size. Follow the care label.</li></ul>"
+        },
+        "vi": {
+          "name": "Áo parka mũ trùm vàng",
+          "slug": "yellow-hooded-parka",
+          "description": "Sáng màu, rộng rãi, sẵn sàng cho ngày mưa.",
+          "content": "<p>Sáng màu, rộng rãi, sẵn sàng cho ngày mưa.</p><h3>Chất liệu & phom dáng</h3><ul><li>Polyester tái chế phủ chống nước.</li><li>Đúng cỡ. Giặt theo hướng dẫn trên nhãn.</li></ul>"
+        }
+      }
+    },
+    {
+      "slug": "leather-rider-jacket",
+      "brand": "Atelier",
+      "categories": [
+        "men",
+        "outerwear"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "values": [
+            "Black",
+            "Brown"
+          ],
+          "translations": {
+            "vi": {
+              "name": "Màu",
+              "values": [
+                "Đen",
+                "Nâu"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Size",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ],
+          "translations": {
+            "vi": {
+              "name": "Kích cỡ",
+              "values": [
+                "S",
+                "M",
+                "L",
+                "XL"
+              ]
+            }
+          }
+        }
+      ],
+      "variants": [
+        {
+          "sku": "FS-14-BLA-S",
+          "options": {
+            "Color": "Black",
+            "Size": "S"
+          },
+          "price": 28900,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 0
+        },
+        {
+          "sku": "FS-14-BLA-M",
+          "options": {
+            "Color": "Black",
+            "Size": "M"
+          },
+          "price": 28900,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 1
+        },
+        {
+          "sku": "FS-14-BLA-L",
+          "options": {
+            "Color": "Black",
+            "Size": "L"
+          },
+          "price": 28900,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 2
+        },
+        {
+          "sku": "FS-14-BLA-XL",
+          "options": {
+            "Color": "Black",
+            "Size": "XL"
+          },
+          "price": 28900,
+          "compare_at_price": null,
+          "stock": 3,
+          "position": 3
+        },
+        {
+          "sku": "FS-14-BRO-S",
+          "options": {
+            "Color": "Brown",
+            "Size": "S"
+          },
+          "price": 28900,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 4
+        },
+        {
+          "sku": "FS-14-BRO-M",
+          "options": {
+            "Color": "Brown",
+            "Size": "M"
+          },
+          "price": 28900,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 5
+        },
+        {
+          "sku": "FS-14-BRO-L",
+          "options": {
+            "Color": "Brown",
+            "Size": "L"
+          },
+          "price": 28900,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 6
+        },
+        {
+          "sku": "FS-14-BRO-XL",
+          "options": {
+            "Color": "Brown",
+            "Size": "XL"
+          },
+          "price": 28900,
+          "compare_at_price": null,
+          "stock": 3,
+          "position": 7
+        }
+      ],
+      "images": [
+        "products/leather-rider-jacket.jpg"
+      ],
+      "translations": {
+        "en": {
+          "name": "Rider Leather Jacket",
+          "slug": "leather-rider-jacket",
+          "description": "Panelled leather that softens with wear.",
+          "content": "<p>Panelled leather that softens with wear.</p><h3>Fabric & fit</h3><ul><li>Full-grain leather.</li><li>True to size. Follow the care label.</li></ul>"
+        },
+        "vi": {
+          "name": "Áo khoác da biker",
+          "slug": "leather-rider-jacket",
+          "description": "Da phối mảng, mềm dần theo thời gian.",
+          "content": "<p>Da phối mảng, mềm dần theo thời gian.</p><h3>Chất liệu & phom dáng</h3><ul><li>Da thật nguyên tấm.</li><li>Đúng cỡ. Giặt theo hướng dẫn trên nhãn.</li></ul>"
+        }
+      }
+    },
+    {
+      "slug": "navy-two-button-suit",
+      "brand": "Atelier",
+      "categories": [
+        "men"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "values": [
+            "Navy"
+          ],
+          "translations": {
+            "vi": {
+              "name": "Màu",
+              "values": [
+                "Xanh navy"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Size",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ],
+          "translations": {
+            "vi": {
+              "name": "Kích cỡ",
+              "values": [
+                "S",
+                "M",
+                "L",
+                "XL"
+              ]
+            }
+          }
+        }
+      ],
+      "variants": [
+        {
+          "sku": "FS-15-NAV-S",
+          "options": {
+            "Color": "Navy",
+            "Size": "S"
+          },
+          "price": 34900,
+          "compare_at_price": 42000,
+          "stock": 14,
+          "position": 0
+        },
+        {
+          "sku": "FS-15-NAV-M",
+          "options": {
+            "Color": "Navy",
+            "Size": "M"
+          },
+          "price": 34900,
+          "compare_at_price": 42000,
+          "stock": 14,
+          "position": 1
+        },
+        {
+          "sku": "FS-15-NAV-L",
+          "options": {
+            "Color": "Navy",
+            "Size": "L"
+          },
+          "price": 34900,
+          "compare_at_price": 42000,
+          "stock": 14,
+          "position": 2
+        },
+        {
+          "sku": "FS-15-NAV-XL",
+          "options": {
+            "Color": "Navy",
+            "Size": "XL"
+          },
+          "price": 34900,
+          "compare_at_price": 42000,
+          "stock": 3,
+          "position": 3
+        }
+      ],
+      "images": [
+        "products/navy-two-button-suit.jpg",
+        "products/navy-two-button-suit-2.jpg"
+      ],
+      "translations": {
+        "en": {
+          "name": "Navy Two-Button Suit",
+          "slug": "navy-two-button-suit",
+          "description": "A slim two-button suit for long days.",
+          "content": "<p>A slim two-button suit for long days.</p><h3>Fabric & fit</h3><ul><li>Wool with a touch of stretch.</li><li>True to size. Follow the care label.</li></ul>"
+        },
+        "vi": {
+          "name": "Bộ vest navy hai nút",
+          "slug": "navy-two-button-suit",
+          "description": "Vest hai nút phom gọn cho ngày dài.",
+          "content": "<p>Vest hai nút phom gọn cho ngày dài.</p><h3>Chất liệu & phom dáng</h3><ul><li>Len pha co giãn nhẹ.</li><li>Đúng cỡ. Giặt theo hướng dẫn trên nhãn.</li></ul>"
+        }
+      }
+    },
+    {
+      "slug": "poplin-dress-shirt",
+      "brand": "Atelier",
+      "categories": [
+        "men"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "values": [
+            "White"
+          ],
+          "translations": {
+            "vi": {
+              "name": "Màu",
+              "values": [
+                "Trắng"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Size",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ],
+          "translations": {
+            "vi": {
+              "name": "Kích cỡ",
+              "values": [
+                "S",
+                "M",
+                "L",
+                "XL"
+              ]
+            }
+          }
+        }
+      ],
+      "variants": [
+        {
+          "sku": "FS-16-WHI-S",
+          "options": {
+            "Color": "White",
+            "Size": "S"
+          },
+          "price": 6400,
+          "compare_at_price": null,
+          "stock": 0,
+          "position": 0
+        },
+        {
+          "sku": "FS-16-WHI-M",
+          "options": {
+            "Color": "White",
+            "Size": "M"
+          },
+          "price": 6400,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 1
+        },
+        {
+          "sku": "FS-16-WHI-L",
+          "options": {
+            "Color": "White",
+            "Size": "L"
+          },
+          "price": 6400,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 2
+        },
+        {
+          "sku": "FS-16-WHI-XL",
+          "options": {
+            "Color": "White",
+            "Size": "XL"
+          },
+          "price": 6400,
+          "compare_at_price": null,
+          "stock": 3,
+          "position": 3
+        }
+      ],
+      "images": [
+        "products/poplin-dress-shirt.jpg"
+      ],
+      "translations": {
+        "en": {
+          "name": "Poplin Dress Shirt",
+          "slug": "poplin-dress-shirt",
+          "description": "A crisp collar that holds its line.",
+          "content": "<p>A crisp collar that holds its line.</p><h3>Fabric & fit</h3><ul><li>Two-ply cotton poplin.</li><li>True to size. Follow the care label.</li></ul>"
+        },
+        "vi": {
+          "name": "Sơ mi poplin",
+          "slug": "poplin-dress-shirt",
+          "description": "Cổ áo đứng phom.",
+          "content": "<p>Cổ áo đứng phom.</p><h3>Chất liệu & phom dáng</h3><ul><li>Cotton poplin hai sợi.</li><li>Đúng cỡ. Giặt theo hướng dẫn trên nhãn.</li></ul>"
+        }
+      }
+    },
+    {
+      "slug": "striped-cotton-tee",
+      "brand": "Weekend",
+      "categories": [
+        "men"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "values": [
+            "Grey"
+          ],
+          "translations": {
+            "vi": {
+              "name": "Màu",
+              "values": [
+                "Xám"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Size",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ],
+          "translations": {
+            "vi": {
+              "name": "Kích cỡ",
+              "values": [
+                "S",
+                "M",
+                "L",
+                "XL"
+              ]
+            }
+          }
+        }
+      ],
+      "variants": [
+        {
+          "sku": "FS-17-GRE-S",
+          "options": {
+            "Color": "Grey",
+            "Size": "S"
+          },
+          "price": 3400,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 0
+        },
+        {
+          "sku": "FS-17-GRE-M",
+          "options": {
+            "Color": "Grey",
+            "Size": "M"
+          },
+          "price": 3400,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 1
+        },
+        {
+          "sku": "FS-17-GRE-L",
+          "options": {
+            "Color": "Grey",
+            "Size": "L"
+          },
+          "price": 3400,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 2
+        },
+        {
+          "sku": "FS-17-GRE-XL",
+          "options": {
+            "Color": "Grey",
+            "Size": "XL"
+          },
+          "price": 3400,
+          "compare_at_price": null,
+          "stock": 3,
+          "position": 3
+        }
+      ],
+      "images": [
+        "products/striped-cotton-tee.jpg"
+      ],
+      "translations": {
+        "en": {
+          "name": "Mariner Stripe Tee",
+          "slug": "striped-cotton-tee",
+          "description": "A relaxed tee with textured stripes.",
+          "content": "<p>A relaxed tee with textured stripes.</p><h3>Fabric & fit</h3><ul><li>Slub cotton.</li><li>True to size. Follow the care label.</li></ul>"
+        },
+        "vi": {
+          "name": "Áo thun kẻ thủy thủ",
+          "slug": "striped-cotton-tee",
+          "description": "Áo thun rộng vừa, kẻ có vân nổi.",
+          "content": "<p>Áo thun rộng vừa, kẻ có vân nổi.</p><h3>Chất liệu & phom dáng</h3><ul><li>Cotton slub.</li><li>Đúng cỡ. Giặt theo hướng dẫn trên nhãn.</li></ul>"
+        }
+      }
+    },
+    {
+      "slug": "grey-shawl-cardigan",
+      "brand": "Weekend",
+      "categories": [
+        "men",
+        "knitwear"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "values": [
+            "Grey"
+          ],
+          "translations": {
+            "vi": {
+              "name": "Màu",
+              "values": [
+                "Xám"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Size",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ],
+          "translations": {
+            "vi": {
+              "name": "Kích cỡ",
+              "values": [
+                "S",
+                "M",
+                "L",
+                "XL"
+              ]
+            }
+          }
+        }
+      ],
+      "variants": [
+        {
+          "sku": "FS-18-GRE-S",
+          "options": {
+            "Color": "Grey",
+            "Size": "S"
+          },
+          "price": 9800,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 0
+        },
+        {
+          "sku": "FS-18-GRE-M",
+          "options": {
+            "Color": "Grey",
+            "Size": "M"
+          },
+          "price": 9800,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 1
+        },
+        {
+          "sku": "FS-18-GRE-L",
+          "options": {
+            "Color": "Grey",
+            "Size": "L"
+          },
+          "price": 9800,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 2
+        },
+        {
+          "sku": "FS-18-GRE-XL",
+          "options": {
+            "Color": "Grey",
+            "Size": "XL"
+          },
+          "price": 9800,
+          "compare_at_price": null,
+          "stock": 3,
+          "position": 3
+        }
+      ],
+      "images": [
+        "products/grey-shawl-cardigan.jpg",
+        "products/grey-shawl-cardigan-2.jpg"
+      ],
+      "translations": {
+        "en": {
+          "name": "Shawl-Collar Cardigan",
+          "slug": "grey-shawl-cardigan",
+          "description": "The layer that replaces a blazer.",
+          "content": "<p>The layer that replaces a blazer.</p><h3>Fabric & fit</h3><ul><li>Merino blend.</li><li>True to size. Follow the care label.</li></ul>"
+        },
+        "vi": {
+          "name": "Áo cardigan cổ khăn",
+          "slug": "grey-shawl-cardigan",
+          "description": "Lớp áo thay thế blazer.",
+          "content": "<p>Lớp áo thay thế blazer.</p><h3>Chất liệu & phom dáng</h3><ul><li>Len merino pha.</li><li>Đúng cỡ. Giặt theo hướng dẫn trên nhãn.</li></ul>"
+        }
+      }
+    },
+    {
+      "slug": "rust-cable-knit",
+      "brand": "Studio",
+      "categories": [
+        "women",
+        "knitwear"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "values": [
+            "Rust"
+          ],
+          "translations": {
+            "vi": {
+              "name": "Màu",
+              "values": [
+                "Cam đất"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ],
+          "translations": {
+            "vi": {
+              "name": "Kích cỡ",
+              "values": [
+                "XS",
+                "S",
+                "M",
+                "L",
+                "XL"
+              ]
+            }
+          }
+        }
+      ],
+      "variants": [
+        {
+          "sku": "FS-19-RUS-XS",
+          "options": {
+            "Color": "Rust",
+            "Size": "XS"
+          },
+          "price": 11200,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 0
+        },
+        {
+          "sku": "FS-19-RUS-S",
+          "options": {
+            "Color": "Rust",
+            "Size": "S"
+          },
+          "price": 11200,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 1
+        },
+        {
+          "sku": "FS-19-RUS-M",
+          "options": {
+            "Color": "Rust",
+            "Size": "M"
+          },
+          "price": 11200,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 2
+        },
+        {
+          "sku": "FS-19-RUS-L",
+          "options": {
+            "Color": "Rust",
+            "Size": "L"
+          },
+          "price": 11200,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 3
+        },
+        {
+          "sku": "FS-19-RUS-XL",
+          "options": {
+            "Color": "Rust",
+            "Size": "XL"
+          },
+          "price": 11200,
+          "compare_at_price": null,
+          "stock": 3,
+          "position": 4
+        }
+      ],
+      "images": [
+        "products/rust-cable-knit.jpg"
+      ],
+      "translations": {
+        "en": {
+          "name": "Rust Cable Knit",
+          "slug": "rust-cable-knit",
+          "description": "A dense cable knit in burnt orange.",
+          "content": "<p>A dense cable knit in burnt orange.</p><h3>Fabric & fit</h3><ul><li>Undyed-yarn wool blend.</li><li>True to size. Follow the care label.</li></ul>"
+        },
+        "vi": {
+          "name": "Áo len thừng cam đất",
+          "slug": "rust-cable-knit",
+          "description": "Len thừng dày dặn sắc cam cháy.",
+          "content": "<p>Len thừng dày dặn sắc cam cháy.</p><h3>Chất liệu & phom dáng</h3><ul><li>Len pha sợi tự nhiên.</li><li>Đúng cỡ. Giặt theo hướng dẫn trên nhãn.</li></ul>"
+        }
+      }
+    },
+    {
+      "slug": "indigo-straight-jeans",
+      "brand": "Weekend",
+      "categories": [
+        "men"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "values": [
+            "Indigo"
+          ],
+          "translations": {
+            "vi": {
+              "name": "Màu",
+              "values": [
+                "Chàm"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Size",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ],
+          "translations": {
+            "vi": {
+              "name": "Kích cỡ",
+              "values": [
+                "S",
+                "M",
+                "L",
+                "XL"
+              ]
+            }
+          }
+        }
+      ],
+      "variants": [
+        {
+          "sku": "FS-20-IND-S",
+          "options": {
+            "Color": "Indigo",
+            "Size": "S"
+          },
+          "price": 7900,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 0
+        },
+        {
+          "sku": "FS-20-IND-M",
+          "options": {
+            "Color": "Indigo",
+            "Size": "M"
+          },
+          "price": 7900,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 1
+        },
+        {
+          "sku": "FS-20-IND-L",
+          "options": {
+            "Color": "Indigo",
+            "Size": "L"
+          },
+          "price": 7900,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 2
+        },
+        {
+          "sku": "FS-20-IND-XL",
+          "options": {
+            "Color": "Indigo",
+            "Size": "XL"
+          },
+          "price": 7900,
+          "compare_at_price": null,
+          "stock": 3,
+          "position": 3
+        }
+      ],
+      "images": [
+        "products/indigo-straight-jeans.jpg",
+        "products/indigo-straight-jeans-2.jpg"
+      ],
+      "translations": {
+        "en": {
+          "name": "Straight Indigo Jeans",
+          "slug": "indigo-straight-jeans",
+          "description": "A mid-rise straight leg that ages well.",
+          "content": "<p>A mid-rise straight leg that ages well.</p><h3>Fabric & fit</h3><ul><li>13 oz organic denim.</li><li>True to size. Follow the care label.</li></ul>"
+        },
+        "vi": {
+          "name": "Quần jean ống đứng",
+          "slug": "indigo-straight-jeans",
+          "description": "Lưng vừa, ống đứng, càng mặc càng đẹp.",
+          "content": "<p>Lưng vừa, ống đứng, càng mặc càng đẹp.</p><h3>Chất liệu & phom dáng</h3><ul><li>Denim hữu cơ 13 oz.</li><li>Đúng cỡ. Giặt theo hướng dẫn trên nhãn.</li></ul>"
+        }
+      }
+    },
+    {
+      "slug": "canvas-low-sneakers",
+      "brand": "Field",
+      "categories": [
+        "shoes"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "values": [
+            "Olive"
+          ],
+          "translations": {
+            "vi": {
+              "name": "Màu",
+              "values": [
+                "Xanh ô liu"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Size",
+          "values": [
+            "40",
+            "41",
+            "42",
+            "43",
+            "44"
+          ],
+          "translations": {
+            "vi": {
+              "name": "Kích cỡ",
+              "values": [
+                "40",
+                "41",
+                "42",
+                "43",
+                "44"
+              ]
+            }
+          }
+        }
+      ],
+      "variants": [
+        {
+          "sku": "FS-21-OLI-40",
+          "options": {
+            "Color": "Olive",
+            "Size": "40"
+          },
+          "price": 6200,
+          "compare_at_price": 7800,
+          "stock": 0,
+          "position": 0
+        },
+        {
+          "sku": "FS-21-OLI-41",
+          "options": {
+            "Color": "Olive",
+            "Size": "41"
+          },
+          "price": 6200,
+          "compare_at_price": 7800,
+          "stock": 14,
+          "position": 1
+        },
+        {
+          "sku": "FS-21-OLI-42",
+          "options": {
+            "Color": "Olive",
+            "Size": "42"
+          },
+          "price": 6200,
+          "compare_at_price": 7800,
+          "stock": 14,
+          "position": 2
+        },
+        {
+          "sku": "FS-21-OLI-43",
+          "options": {
+            "Color": "Olive",
+            "Size": "43"
+          },
+          "price": 6200,
+          "compare_at_price": 7800,
+          "stock": 14,
+          "position": 3
+        },
+        {
+          "sku": "FS-21-OLI-44",
+          "options": {
+            "Color": "Olive",
+            "Size": "44"
+          },
+          "price": 6200,
+          "compare_at_price": 7800,
+          "stock": 3,
+          "position": 4
+        }
+      ],
+      "images": [
+        "products/canvas-low-sneakers.jpg"
+      ],
+      "translations": {
+        "en": {
+          "name": "Canvas Low Sneakers",
+          "slug": "canvas-low-sneakers",
+          "description": "Low, light and easy to pack.",
+          "content": "<p>Low, light and easy to pack.</p><h3>Fabric & fit</h3><ul><li>Cotton canvas and natural rubber.</li><li>True to size. Follow the care label.</li></ul>"
+        },
+        "vi": {
+          "name": "Giày sneaker vải cổ thấp",
+          "slug": "canvas-low-sneakers",
+          "description": "Cổ thấp, nhẹ, dễ mang theo.",
+          "content": "<p>Cổ thấp, nhẹ, dễ mang theo.</p><h3>Chất liệu & phom dáng</h3><ul><li>Vải cotton và cao su tự nhiên.</li><li>Đúng cỡ. Giặt theo hướng dẫn trên nhãn.</li></ul>"
+        }
+      }
+    },
+    {
+      "slug": "tan-leather-brogues",
+      "brand": "Atelier",
+      "categories": [
+        "shoes",
+        "men"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "values": [
+            "Tan"
+          ],
+          "translations": {
+            "vi": {
+              "name": "Màu",
+              "values": [
+                "Nâu bò"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Size",
+          "values": [
+            "40",
+            "41",
+            "42",
+            "43",
+            "44"
+          ],
+          "translations": {
+            "vi": {
+              "name": "Kích cỡ",
+              "values": [
+                "40",
+                "41",
+                "42",
+                "43",
+                "44"
+              ]
+            }
+          }
+        }
+      ],
+      "variants": [
+        {
+          "sku": "FS-22-TAN-40",
+          "options": {
+            "Color": "Tan",
+            "Size": "40"
+          },
+          "price": 15800,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 0
+        },
+        {
+          "sku": "FS-22-TAN-41",
+          "options": {
+            "Color": "Tan",
+            "Size": "41"
+          },
+          "price": 15800,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 1
+        },
+        {
+          "sku": "FS-22-TAN-42",
+          "options": {
+            "Color": "Tan",
+            "Size": "42"
+          },
+          "price": 15800,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 2
+        },
+        {
+          "sku": "FS-22-TAN-43",
+          "options": {
+            "Color": "Tan",
+            "Size": "43"
+          },
+          "price": 15800,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 3
+        },
+        {
+          "sku": "FS-22-TAN-44",
+          "options": {
+            "Color": "Tan",
+            "Size": "44"
+          },
+          "price": 15800,
+          "compare_at_price": null,
+          "stock": 3,
+          "position": 4
+        }
+      ],
+      "images": [
+        "products/tan-leather-brogues.jpg"
+      ],
+      "translations": {
+        "en": {
+          "name": "Tan Leather Brogues",
+          "slug": "tan-leather-brogues",
+          "description": "Punched detailing and a stacked heel.",
+          "content": "<p>Punched detailing and a stacked heel.</p><h3>Fabric & fit</h3><ul><li>Leather upper and lining.</li><li>True to size. Follow the care label.</li></ul>"
+        },
+        "vi": {
+          "name": "Giày da đục lỗ nâu bò",
+          "slug": "tan-leather-brogues",
+          "description": "Hoa văn đục lỗ và gót xếp lớp.",
+          "content": "<p>Hoa văn đục lỗ và gót xếp lớp.</p><h3>Chất liệu & phom dáng</h3><ul><li>Da thật cả trong lẫn ngoài.</li><li>Đúng cỡ. Giặt theo hướng dẫn trên nhãn.</li></ul>"
+        }
+      }
+    },
+    {
+      "slug": "lace-up-ankle-boots",
+      "brand": "Field",
+      "categories": [
+        "shoes",
+        "women"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "values": [
+            "Sand"
+          ],
+          "translations": {
+            "vi": {
+              "name": "Màu",
+              "values": [
+                "Be cát"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Size",
+          "values": [
+            "36",
+            "37",
+            "38",
+            "39",
+            "40"
+          ],
+          "translations": {
+            "vi": {
+              "name": "Kích cỡ",
+              "values": [
+                "36",
+                "37",
+                "38",
+                "39",
+                "40"
+              ]
+            }
+          }
+        }
+      ],
+      "variants": [
+        {
+          "sku": "FS-23-SAN-36",
+          "options": {
+            "Color": "Sand",
+            "Size": "36"
+          },
+          "price": 11900,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 0
+        },
+        {
+          "sku": "FS-23-SAN-37",
+          "options": {
+            "Color": "Sand",
+            "Size": "37"
+          },
+          "price": 11900,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 1
+        },
+        {
+          "sku": "FS-23-SAN-38",
+          "options": {
+            "Color": "Sand",
+            "Size": "38"
+          },
+          "price": 11900,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 2
+        },
+        {
+          "sku": "FS-23-SAN-39",
+          "options": {
+            "Color": "Sand",
+            "Size": "39"
+          },
+          "price": 11900,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 3
+        },
+        {
+          "sku": "FS-23-SAN-40",
+          "options": {
+            "Color": "Sand",
+            "Size": "40"
+          },
+          "price": 11900,
+          "compare_at_price": null,
+          "stock": 3,
+          "position": 4
+        }
+      ],
+      "images": [
+        "products/lace-up-ankle-boots.jpg",
+        "products/lace-up-ankle-boots-2.jpg"
+      ],
+      "translations": {
+        "en": {
+          "name": "Lace-Up Ankle Boots",
+          "slug": "lace-up-ankle-boots",
+          "description": "A soft ankle boot with a walking sole.",
+          "content": "<p>A soft ankle boot with a walking sole.</p><h3>Fabric & fit</h3><ul><li>Nubuck leather.</li><li>True to size. Follow the care label.</li></ul>"
+        },
+        "vi": {
+          "name": "Bốt cổ thấp buộc dây",
+          "slug": "lace-up-ankle-boots",
+          "description": "Bốt cổ thấp mềm, đế êm để đi bộ.",
+          "content": "<p>Bốt cổ thấp mềm, đế êm để đi bộ.</p><h3>Chất liệu & phom dáng</h3><ul><li>Da nubuck.</li><li>Đúng cỡ. Giặt theo hướng dẫn trên nhãn.</li></ul>"
+        }
+      }
+    },
+    {
+      "slug": "suede-tall-boots",
+      "brand": "Atelier",
+      "categories": [
+        "shoes",
+        "women"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "values": [
+            "Brown"
+          ],
+          "translations": {
+            "vi": {
+              "name": "Màu",
+              "values": [
+                "Nâu"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Size",
+          "values": [
+            "36",
+            "37",
+            "38",
+            "39",
+            "40"
+          ],
+          "translations": {
+            "vi": {
+              "name": "Kích cỡ",
+              "values": [
+                "36",
+                "37",
+                "38",
+                "39",
+                "40"
+              ]
+            }
+          }
+        }
+      ],
+      "variants": [
+        {
+          "sku": "FS-24-BRO-36",
+          "options": {
+            "Color": "Brown",
+            "Size": "36"
+          },
+          "price": 19800,
+          "compare_at_price": 24500,
+          "stock": 14,
+          "position": 0
+        },
+        {
+          "sku": "FS-24-BRO-37",
+          "options": {
+            "Color": "Brown",
+            "Size": "37"
+          },
+          "price": 19800,
+          "compare_at_price": 24500,
+          "stock": 14,
+          "position": 1
+        },
+        {
+          "sku": "FS-24-BRO-38",
+          "options": {
+            "Color": "Brown",
+            "Size": "38"
+          },
+          "price": 19800,
+          "compare_at_price": 24500,
+          "stock": 14,
+          "position": 2
+        },
+        {
+          "sku": "FS-24-BRO-39",
+          "options": {
+            "Color": "Brown",
+            "Size": "39"
+          },
+          "price": 19800,
+          "compare_at_price": 24500,
+          "stock": 14,
+          "position": 3
+        },
+        {
+          "sku": "FS-24-BRO-40",
+          "options": {
+            "Color": "Brown",
+            "Size": "40"
+          },
+          "price": 19800,
+          "compare_at_price": 24500,
+          "stock": 3,
+          "position": 4
+        }
+      ],
+      "images": [
+        "products/suede-tall-boots.jpg"
+      ],
+      "translations": {
+        "en": {
+          "name": "Tall Heritage Boots",
+          "slug": "suede-tall-boots",
+          "description": "Knee-height with a sensible block heel.",
+          "content": "<p>Knee-height with a sensible block heel.</p><h3>Fabric & fit</h3><ul><li>Burnished leather.</li><li>True to size. Follow the care label.</li></ul>"
+        },
+        "vi": {
+          "name": "Bốt cao cổ cổ điển",
+          "slug": "suede-tall-boots",
+          "description": "Cao đến gối, gót vuông chắc chân.",
+          "content": "<p>Cao đến gối, gót vuông chắc chân.</p><h3>Chất liệu & phom dáng</h3><ul><li>Da đánh bóng.</li><li>Đúng cỡ. Giặt theo hướng dẫn trên nhãn.</li></ul>"
+        }
+      }
+    },
+    {
+      "slug": "strappy-block-heels",
+      "brand": "Studio",
+      "categories": [
+        "shoes",
+        "women"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "values": [
+            "Black"
+          ],
+          "translations": {
+            "vi": {
+              "name": "Màu",
+              "values": [
+                "Đen"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Size",
+          "values": [
+            "36",
+            "37",
+            "38",
+            "39",
+            "40"
+          ],
+          "translations": {
+            "vi": {
+              "name": "Kích cỡ",
+              "values": [
+                "36",
+                "37",
+                "38",
+                "39",
+                "40"
+              ]
+            }
+          }
+        }
+      ],
+      "variants": [
+        {
+          "sku": "FS-25-BLA-36",
+          "options": {
+            "Color": "Black",
+            "Size": "36"
+          },
+          "price": 8800,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 0
+        },
+        {
+          "sku": "FS-25-BLA-37",
+          "options": {
+            "Color": "Black",
+            "Size": "37"
+          },
+          "price": 8800,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 1
+        },
+        {
+          "sku": "FS-25-BLA-38",
+          "options": {
+            "Color": "Black",
+            "Size": "38"
+          },
+          "price": 8800,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 2
+        },
+        {
+          "sku": "FS-25-BLA-39",
+          "options": {
+            "Color": "Black",
+            "Size": "39"
+          },
+          "price": 8800,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 3
+        },
+        {
+          "sku": "FS-25-BLA-40",
+          "options": {
+            "Color": "Black",
+            "Size": "40"
+          },
+          "price": 8800,
+          "compare_at_price": null,
+          "stock": 3,
+          "position": 4
+        }
+      ],
+      "images": [
+        "products/strappy-block-heels.jpg"
+      ],
+      "translations": {
+        "en": {
+          "name": "Strappy Heeled Sandals",
+          "slug": "strappy-block-heels",
+          "description": "Three straps and a confident height.",
+          "content": "<p>Three straps and a confident height.</p><h3>Fabric & fit</h3><ul><li>Leather with a padded insole.</li><li>True to size. Follow the care label.</li></ul>"
+        },
+        "vi": {
+          "name": "Sandal cao gót quai mảnh",
+          "slug": "strappy-block-heels",
+          "description": "Ba quai ngang và độ cao tự tin.",
+          "content": "<p>Ba quai ngang và độ cao tự tin.</p><h3>Chất liệu & phom dáng</h3><ul><li>Da, lót đệm êm.</li><li>Đúng cỡ. Giặt theo hướng dẫn trên nhãn.</li></ul>"
+        }
+      }
+    },
+    {
+      "slug": "weekend-leather-duffel",
+      "brand": "Atelier",
+      "categories": [
+        "bags"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "values": [
+            "Brown"
+          ],
+          "translations": {
+            "vi": {
+              "name": "Màu",
+              "values": [
+                "Nâu"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Size",
+          "values": [
+            "One size"
+          ],
+          "translations": {
+            "vi": {
+              "name": "Kích cỡ",
+              "values": [
+                "Một cỡ"
+              ]
+            }
+          }
+        }
+      ],
+      "variants": [
+        {
+          "sku": "FS-26-BRO-ONESIZE",
+          "options": {
+            "Color": "Brown",
+            "Size": "One size"
+          },
+          "price": 22900,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 0
+        }
+      ],
+      "images": [
+        "products/weekend-leather-duffel.jpg"
+      ],
+      "translations": {
+        "en": {
+          "name": "Weekender Leather Duffel",
+          "slug": "weekend-leather-duffel",
+          "description": "Room for two nights, pockets for the rest.",
+          "content": "<p>Room for two nights, pockets for the rest.</p><h3>Fabric & fit</h3><ul><li>Vegetable-tanned leather.</li><li>True to size. Follow the care label.</li></ul>"
+        },
+        "vi": {
+          "name": "Túi du lịch da",
+          "slug": "weekend-leather-duffel",
+          "description": "Đủ chỗ cho hai đêm, nhiều ngăn tiện dụng.",
+          "content": "<p>Đủ chỗ cho hai đêm, nhiều ngăn tiện dụng.</p><h3>Chất liệu & phom dáng</h3><ul><li>Da thuộc thực vật.</li><li>Đúng cỡ. Giặt theo hướng dẫn trên nhãn.</li></ul>"
+        }
+      }
+    },
+    {
+      "slug": "woven-straw-tote",
+      "brand": "Weekend",
+      "categories": [
+        "bags"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "values": [
+            "Sand"
+          ],
+          "translations": {
+            "vi": {
+              "name": "Màu",
+              "values": [
+                "Be cát"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Size",
+          "values": [
+            "One size"
+          ],
+          "translations": {
+            "vi": {
+              "name": "Kích cỡ",
+              "values": [
+                "Một cỡ"
+              ]
+            }
+          }
+        }
+      ],
+      "variants": [
+        {
+          "sku": "FS-27-SAN-ONESIZE",
+          "options": {
+            "Color": "Sand",
+            "Size": "One size"
+          },
+          "price": 4800,
+          "compare_at_price": null,
+          "stock": 14,
+          "position": 0
+        }
+      ],
+      "images": [
+        "products/woven-straw-tote.jpg"
+      ],
+      "translations": {
+        "en": {
+          "name": "Woven Straw Tote",
+          "slug": "woven-straw-tote",
+          "description": "A round tote for markets and beaches.",
+          "content": "<p>A round tote for markets and beaches.</p><h3>Fabric & fit</h3><ul><li>Handwoven natural fibre.</li><li>True to size. Follow the care label.</li></ul>"
+        },
+        "vi": {
+          "name": "Túi cói đan",
+          "slug": "woven-straw-tote",
+          "description": "Túi tròn cho đi chợ và đi biển.",
+          "content": "<p>Túi tròn cho đi chợ và đi biển.</p><h3>Chất liệu & phom dáng</h3><ul><li>Sợi tự nhiên đan tay.</li><li>Đúng cỡ. Giặt theo hướng dẫn trên nhãn.</li></ul>"
+        }
+      }
+    },
+    {
+      "slug": "blush-city-backpack",
+      "brand": "Studio",
+      "categories": [
+        "bags"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "values": [
+            "Blush"
+          ],
+          "translations": {
+            "vi": {
+              "name": "Màu",
+              "values": [
+                "Hồng phấn"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Size",
+          "values": [
+            "One size"
+          ],
+          "translations": {
+            "vi": {
+              "name": "Kích cỡ",
+              "values": [
+                "Một cỡ"
+              ]
+            }
+          }
+        }
+      ],
+      "variants": [
+        {
+          "sku": "FS-28-BLU-ONESIZE",
+          "options": {
+            "Color": "Blush",
+            "Size": "One size"
+          },
+          "price": 7400,
+          "compare_at_price": 9200,
+          "stock": 14,
+          "position": 0
+        }
+      ],
+      "images": [
+        "products/blush-city-backpack.jpg"
+      ],
+      "translations": {
+        "en": {
+          "name": "Blush City Backpack",
+          "slug": "blush-city-backpack",
+          "description": "A compact backpack with a flap closure.",
+          "content": "<p>A compact backpack with a flap closure.</p><h3>Fabric & fit</h3><ul><li>Grained leather alternative.</li><li>True to size. Follow the care label.</li></ul>"
+        },
+        "vi": {
+          "name": "Balo mini hồng phấn",
+          "slug": "blush-city-backpack",
+          "description": "Balo nhỏ gọn với nắp gập.",
+          "content": "<p>Balo nhỏ gọn với nắp gập.</p><h3>Chất liệu & phom dáng</h3><ul><li>Chất liệu giả da vân hạt.</li><li>Đúng cỡ. Giặt theo hướng dẫn trên nhãn.</li></ul>"
+        }
+      }
+    }
+  ],
+  "coupons": [
+    {
+      "code": "WELCOME10",
+      "type": "percent",
+      "value": 10
+    },
+    {
+      "code": "FREESHIP",
+      "type": "percent",
+      "value": 0,
+      "free_shipping": true,
+      "min_subtotal": 5000
+    }
+  ],
+  "payment_methods": [
+    {
+      "driver": "cod",
+      "position": 0,
+      "translations": {
+        "en": {
+          "name": "Cash on delivery",
+          "instructions": "Pay when your parcel arrives."
+        },
+        "vi": {
+          "name": "Thanh toán khi nhận hàng",
+          "instructions": "Thanh toán khi bạn nhận hàng."
+        }
+      }
+    },
+    {
+      "driver": "bank_transfer",
+      "position": 1,
+      "translations": {
+        "en": {
+          "name": "Bank transfer",
+          "instructions": "Demo account 0000 0000. Use your order number as the reference."
+        },
+        "vi": {
+          "name": "Chuyển khoản ngân hàng",
+          "instructions": "Tài khoản mẫu 0000 0000. Ghi mã đơn hàng trong nội dung chuyển khoản."
+        }
+      }
+    }
+  ],
+  "shipping_zones": [
+    {
+      "name": "Domestic",
+      "countries": [
+        "US",
+        "VN"
+      ],
+      "rates": [
+        {
+          "name": "Standard delivery",
+          "type": "flat",
+          "price": 900
+        },
+        {
+          "name": "Free delivery",
+          "type": "free",
+          "price": 0,
+          "min_subtotal": 15000
+        }
+      ]
+    }
+  ],
+  "blog_categories": [
+    {
+      "slug": "style",
+      "translations": {
+        "en": {
+          "name": "Style notes",
+          "slug": "style"
+        },
+        "vi": {
+          "name": "Phong cách",
+          "slug": "style-vi"
+        }
+      }
+    },
+    {
+      "slug": "care",
+      "translations": {
+        "en": {
+          "name": "Care",
+          "slug": "care"
+        },
+        "vi": {
+          "name": "Bảo quản",
+          "slug": "care-vi"
+        }
+      }
+    },
+    {
+      "slug": "atelier",
+      "translations": {
+        "en": {
+          "name": "Atelier",
+          "slug": "atelier"
+        },
+        "vi": {
+          "name": "Xưởng may",
+          "slug": "atelier-vi"
+        }
+      }
+    }
+  ],
+  "posts": [
+    {
+      "slug": "how-to-layer-for-cool-mornings",
+      "image": "journal/layering.jpg",
+      "categories": [
+        "style"
+      ],
+      "views": 400,
+      "translations": {
+        "en": {
+          "title": "How to layer for cool mornings",
+          "slug": "how-to-layer-for-cool-mornings",
+          "description": "Three pieces that work from the first commute to a late dinner.",
+          "content": "<p>Three pieces that work from the first commute to a late dinner.</p><p>Start close to the skin with a fine rib or a cotton tee. It should disappear under everything else.</p><p>Add warmth with a cardigan or cable knit, then finish with a coat long enough to cover both.</p>"
+        },
+        "vi": {
+          "title": "Cách phối lớp cho buổi sáng se lạnh",
+          "slug": "how-to-layer-for-cool-mornings-vi",
+          "description": "Ba món đồ đi cùng bạn từ sáng sớm đến bữa tối muộn.",
+          "content": "<p>Ba món đồ đi cùng bạn từ sáng sớm đến bữa tối muộn.</p><p>Bắt đầu bằng áo len gân mỏng hoặc áo thun cotton ôm vừa, gọn dưới mọi lớp khác.</p><p>Thêm cardigan hoặc len thừng để giữ ấm, rồi khoác ngoài một chiếc áo đủ dài.</p>"
+        }
+      }
+    },
+    {
+      "slug": "caring-for-knitwear",
+      "image": "journal/care.jpg",
+      "categories": [
+        "care"
+      ],
+      "views": 340,
+      "translations": {
+        "en": {
+          "title": "Caring for knitwear",
+          "slug": "caring-for-knitwear",
+          "description": "Wash less, dry flat and your favourite knit will outlast the season.",
+          "content": "<p>Wash less, dry flat and your favourite knit will outlast the season.</p><p>Air a knit overnight before deciding it needs washing.</p><p>When it does, use cool water and a gentle detergent, press out the water in a towel and dry it flat.</p>"
+        },
+        "vi": {
+          "title": "Chăm sóc đồ len",
+          "slug": "caring-for-knitwear-vi",
+          "description": "Giặt ít hơn, phơi phẳng, chiếc áo len yêu thích sẽ bền hơn một mùa.",
+          "content": "<p>Giặt ít hơn, phơi phẳng, chiếc áo len yêu thích sẽ bền hơn một mùa.</p><p>Hãy để áo thoáng gió qua đêm trước khi quyết định giặt.</p><p>Khi giặt, dùng nước mát và bột giặt dịu nhẹ, thấm bớt nước bằng khăn rồi phơi phẳng.</p>"
+        }
+      }
+    },
+    {
+      "slug": "building-a-small-wardrobe",
+      "image": "journal/wardrobe.jpg",
+      "categories": [
+        "style"
+      ],
+      "views": 280,
+      "translations": {
+        "en": {
+          "title": "Building a smaller wardrobe",
+          "slug": "building-a-small-wardrobe",
+          "description": "Fewer pieces, more combinations. Where we would begin.",
+          "content": "<p>Fewer pieces, more combinations. Where we would begin.</p><p>Pick two neutrals and one accent colour that you already enjoy wearing.</p><p>Buy the coat and shoes first; they carry every outfit.</p>"
+        },
+        "vi": {
+          "title": "Xây dựng tủ đồ tinh gọn",
+          "slug": "building-a-small-wardrobe-vi",
+          "description": "Ít món hơn, nhiều cách phối hơn. Chúng tôi sẽ bắt đầu từ đâu.",
+          "content": "<p>Ít món hơn, nhiều cách phối hơn. Chúng tôi sẽ bắt đầu từ đâu.</p><p>Chọn hai màu trung tính và một màu nhấn bạn vốn thích mặc.</p><p>Đầu tư áo khoác và giày trước, vì chúng nâng đỡ mọi bộ đồ.</p>"
+        }
+      }
+    },
+    {
+      "slug": "from-sketch-to-rail",
+      "image": "journal/atelier.jpg",
+      "categories": [
+        "atelier"
+      ],
+      "views": 220,
+      "translations": {
+        "en": {
+          "title": "From sketch to rail",
+          "slug": "from-sketch-to-rail",
+          "description": "What happens between a first drawing and a finished garment.",
+          "content": "<p>What happens between a first drawing and a finished garment.</p><p>Every style begins as a line drawing and a swatch.</p><p>Two fittings later, the pattern is adjusted and graded across sizes.</p>"
+        },
+        "vi": {
+          "title": "Từ bản phác đến giá treo",
+          "slug": "from-sketch-to-rail-vi",
+          "description": "Điều gì diễn ra từ nét vẽ đầu tiên đến chiếc áo hoàn chỉnh.",
+          "content": "<p>Điều gì diễn ra từ nét vẽ đầu tiên đến chiếc áo hoàn chỉnh.</p><p>Mỗi thiết kế bắt đầu từ bản phác và một mẫu vải.</p><p>Sau hai lần thử, rập được chỉnh và nhảy cỡ.</p>"
+        }
+      }
+    }
+  ],
+  "pages": [
+    {
+      "slug": "home",
+      "translations": {
+        "en": {
+          "title": "Home",
+          "slug": "home",
+          "description": "",
+          "content": ""
+        },
+        "vi": {
+          "title": "Trang chủ",
+          "slug": "home-vi",
+          "description": "",
+          "content": ""
+        }
+      },
+      "template": "landing",
+      "blocks": [
+        {
+          "block": "hero",
+          "display_order": 1,
+          "data": {
+            "title": "Dressed for the turning season",
+            "description": "Warm tones, honest fabrics and shapes made to be worn again and again."
+          },
+          "translations": {
+            "en": {
+              "label": "Dressed for the turning season",
+              "fields": {
+                "title": "Dressed for the turning season",
+                "description": "Warm tones, honest fabrics and shapes made to be worn again and again."
+              }
+            },
+            "vi": {
+              "label": "Mặc đẹp khi mùa chuyển mình",
+              "fields": {
+                "title": "Mặc đẹp khi mùa chuyển mình",
+                "description": "Gam màu ấm, chất liệu chân thật và phom dáng để mặc đi mặc lại."
+              }
+            }
+          }
+        },
+        {
+          "block": "category_tiles",
+          "display_order": 2,
+          "data": {
+            "title": "Shop by edit",
+            "description": null,
+            "limit": 5
+          },
+          "translations": {
+            "en": {
+              "label": "Shop by edit",
+              "fields": {
+                "title": "Shop by edit",
+                "description": null
+              }
+            },
+            "vi": {
+              "label": "Chọn theo bộ sưu tập",
+              "fields": {
+                "title": "Chọn theo bộ sưu tập",
+                "description": null
+              }
+            }
+          }
+        },
+        {
+          "block": "new_arrivals",
+          "display_order": 3,
+          "data": {
+            "title": "Just landed",
+            "description": "The newest pieces on the rail.",
+            "limit": 8
+          },
+          "translations": {
+            "en": {
+              "label": "Just landed",
+              "fields": {
+                "title": "Just landed",
+                "description": "The newest pieces on the rail."
+              }
+            },
+            "vi": {
+              "label": "Vừa về",
+              "fields": {
+                "title": "Vừa về",
+                "description": "Những món mới nhất trên giá treo."
+              }
+            }
+          }
+        },
+        {
+          "block": "lookbook",
+          "display_order": 4,
+          "data": {
+            "title": "The city lookbook",
+            "description": "Layers for errands, meetings and the long way home."
+          },
+          "translations": {
+            "en": {
+              "label": "The city lookbook",
+              "fields": {
+                "title": "The city lookbook",
+                "description": "Layers for errands, meetings and the long way home."
+              }
+            },
+            "vi": {
+              "label": "Lookbook phố",
+              "fields": {
+                "title": "Lookbook phố",
+                "description": "Lớp áo cho việc vặt, họp hành và đường về thong thả."
+              }
+            }
+          }
+        },
+        {
+          "block": "sale_edit",
+          "display_order": 5,
+          "data": {
+            "title": "Last chance",
+            "description": "Selected styles at a gentler price.",
+            "limit": 4
+          },
+          "translations": {
+            "en": {
+              "label": "Last chance",
+              "fields": {
+                "title": "Last chance",
+                "description": "Selected styles at a gentler price."
+              }
+            },
+            "vi": {
+              "label": "Cơ hội cuối",
+              "fields": {
+                "title": "Cơ hội cuối",
+                "description": "Một số mẫu với giá dễ chịu hơn."
+              }
+            }
+          }
+        },
+        {
+          "block": "story",
+          "display_order": 6,
+          "data": {
+            "title": "Made to be kept",
+            "description": "We design small runs, choose fabrics that age well and tell you how to care for them."
+          },
+          "translations": {
+            "en": {
+              "label": "Made to be kept",
+              "fields": {
+                "title": "Made to be kept",
+                "description": "We design small runs, choose fabrics that age well and tell you how to care for them."
+              }
+            },
+            "vi": {
+              "label": "Làm ra để giữ lâu",
+              "fields": {
+                "title": "Làm ra để giữ lâu",
+                "description": "Chúng tôi may số lượng nhỏ, chọn vải bền đẹp theo thời gian và hướng dẫn bạn cách giữ gìn."
+              }
+            }
+          }
+        },
+        {
+          "block": "journal",
+          "display_order": 7,
+          "data": {
+            "title": "From the journal",
+            "description": null,
+            "limit": 3
+          },
+          "translations": {
+            "en": {
+              "label": "From the journal",
+              "fields": {
+                "title": "From the journal",
+                "description": null
+              }
+            },
+            "vi": {
+              "label": "Từ tạp chí",
+              "fields": {
+                "title": "Từ tạp chí",
+                "description": null
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "about",
+      "translations": {
+        "en": {
+          "title": "Our story",
+          "slug": "about",
+          "description": "A small fashion label.",
+          "content": "<p>Fashion Store is a demonstration shop for a small clothing label. We like warm colours, natural textures and garments that stay in rotation for years.</p><h2>How we work</h2><ul><li>Small production runs.</li><li>Fabrics chosen for how they wear, not only how they look.</li><li>Clear sizing and care advice.</li></ul>"
+        },
+        "vi": {
+          "title": "Câu chuyện",
+          "slug": "about-vi",
+          "description": "Một thương hiệu thời trang nhỏ.",
+          "content": "<p>Fashion Store là cửa hàng mẫu của một thương hiệu quần áo nhỏ. Chúng tôi yêu gam màu ấm, chất liệu tự nhiên và những món đồ mặc được nhiều năm.</p><h2>Cách chúng tôi làm việc</h2><ul><li>Sản xuất số lượng nhỏ.</li><li>Chọn vải theo độ bền khi mặc, không chỉ vẻ ngoài.</li><li>Tư vấn cỡ và cách bảo quản rõ ràng.</li></ul>"
+        }
+      }
+    },
+    {
+      "slug": "size-guide",
+      "translations": {
+        "en": {
+          "title": "Size guide",
+          "slug": "size-guide",
+          "description": "Find your size.",
+          "content": "<p>Measurements are body measurements in centimetres.</p><table><tr><th>Size</th><th>Bust / Chest</th><th>Waist</th><th>Hips</th></tr><tr><td>XS</td><td>80–84</td><td>62–66</td><td>86–90</td></tr><tr><td>S</td><td>85–90</td><td>67–72</td><td>91–96</td></tr><tr><td>M</td><td>91–96</td><td>73–78</td><td>97–102</td></tr><tr><td>L</td><td>97–104</td><td>79–86</td><td>103–108</td></tr><tr><td>XL</td><td>105–112</td><td>87–94</td><td>109–116</td></tr></table>"
+        },
+        "vi": {
+          "title": "Hướng dẫn chọn cỡ",
+          "slug": "size-guide-vi",
+          "description": "Tìm cỡ phù hợp.",
+          "content": "<p>Số đo là số đo cơ thể, tính bằng centimet.</p><table><tr><th>Cỡ</th><th>Ngực</th><th>Eo</th><th>Hông</th></tr><tr><td>XS</td><td>80–84</td><td>62–66</td><td>86–90</td></tr><tr><td>S</td><td>85–90</td><td>67–72</td><td>91–96</td></tr><tr><td>M</td><td>91–96</td><td>73–78</td><td>97–102</td></tr><tr><td>L</td><td>97–104</td><td>79–86</td><td>103–108</td></tr><tr><td>XL</td><td>105–112</td><td>87–94</td><td>109–116</td></tr></table>"
+        }
+      }
+    },
+    {
+      "slug": "delivery-returns",
+      "translations": {
+        "en": {
+          "title": "Delivery & returns",
+          "slug": "delivery-returns",
+          "description": "How orders travel.",
+          "content": "<h2>Delivery</h2><p>Standard delivery takes 3–5 working days and is free on orders over $150.</p><h2>Returns</h2><p>Unworn items with tags can be returned within 30 days.</p>"
+        },
+        "vi": {
+          "title": "Giao hàng & đổi trả",
+          "slug": "delivery-returns-vi",
+          "description": "Đơn hàng được giao thế nào.",
+          "content": "<h2>Giao hàng</h2><p>Giao tiêu chuẩn mất 3–5 ngày làm việc, miễn phí cho đơn trên $150.</p><h2>Đổi trả</h2><p>Sản phẩm chưa mặc, còn nguyên mác được trả trong 30 ngày.</p>"
+        }
+      }
+    },
+    {
+      "slug": "privacy-policy",
+      "translations": {
+        "en": {
+          "title": "Privacy policy",
+          "slug": "privacy-policy",
+          "description": "How we handle data.",
+          "content": "<p>We only collect the details needed to fulfil your order and never sell them. This is demo text: replace it with your own policy.</p>"
+        },
+        "vi": {
+          "title": "Chính sách bảo mật",
+          "slug": "privacy-policy-vi",
+          "description": "Cách chúng tôi xử lý dữ liệu.",
+          "content": "<p>Chúng tôi chỉ thu thập thông tin cần để xử lý đơn hàng và không bán dữ liệu. Đây là nội dung mẫu: hãy thay bằng chính sách của bạn.</p>"
+        }
+      }
+    },
+    {
+      "slug": "terms",
+      "translations": {
+        "en": {
+          "title": "Terms of service",
+          "slug": "terms",
+          "description": "The terms of this shop.",
+          "content": "<p>Prices are shown in US dollars. This is demo text: replace it with your own terms.</p>"
+        },
+        "vi": {
+          "title": "Điều khoản dịch vụ",
+          "slug": "terms-vi",
+          "description": "Điều khoản của cửa hàng.",
+          "content": "<p>Giá hiển thị bằng đô la Mỹ. Đây là nội dung mẫu: hãy thay bằng điều khoản của bạn.</p>"
+        }
+      }
+    }
+  ],
+  "menus": [
+    {
+      "location": "primary",
+      "name": "Fashion Main Menu",
+      "items": [
+        {
+          "translations": {
+            "en": "New in",
+            "vi": "Hàng mới"
+          },
+          "link": "/collections/all?sort=newest"
+        },
+        {
+          "translations": {
+            "en": "Women",
+            "vi": "Nữ"
+          },
+          "category": "women",
+          "children": [
+            {
+              "translations": {
+                "en": "Dresses",
+                "vi": "Đầm"
+              },
+              "category": "dresses"
+            },
+            {
+              "translations": {
+                "en": "Tops & blouses",
+                "vi": "Áo kiểu"
+              },
+              "category": "tops"
+            },
+            {
+              "translations": {
+                "en": "Knitwear",
+                "vi": "Đồ len"
+              },
+              "category": "knitwear"
+            }
+          ]
+        },
+        {
+          "translations": {
+            "en": "Men",
+            "vi": "Nam"
+          },
+          "category": "men"
+        },
+        {
+          "translations": {
+            "en": "Outerwear",
+            "vi": "Áo khoác"
+          },
+          "category": "outerwear"
+        },
+        {
+          "translations": {
+            "en": "Shoes",
+            "vi": "Giày"
+          },
+          "category": "shoes"
+        },
+        {
+          "translations": {
+            "en": "Bags",
+            "vi": "Túi"
+          },
+          "category": "bags"
+        },
+        {
+          "translations": {
+            "en": "Sale",
+            "vi": "Giảm giá"
+          },
+          "link": "/collections/all?sale=1"
+        }
+      ]
+    },
+    {
+      "location": "announcement",
+      "name": "Fashion Announcements",
+      "items": [
+        {
+          "translations": {
+            "en": "Free delivery on orders over $150",
+            "vi": "Miễn phí giao hàng cho đơn trên $150"
+          },
+          "link": "/delivery-returns"
+        },
+        {
+          "translations": {
+            "en": "Use WELCOME10 on your first order",
+            "vi": "Nhập WELCOME10 cho đơn đầu tiên"
+          },
+          "link": "/collections/all"
+        },
+        {
+          "translations": {
+            "en": "30-day returns",
+            "vi": "Đổi trả trong 30 ngày"
+          },
+          "link": "/delivery-returns"
+        }
+      ]
+    },
+    {
+      "location": "services",
+      "name": "Fashion Service Promises",
+      "items": [
+        {
+          "translations": {
+            "en": "Free delivery over $150",
+            "vi": "Miễn phí giao từ $150"
+          },
+          "link": "/delivery-returns"
+        },
+        {
+          "translations": {
+            "en": "30-day returns",
+            "vi": "Đổi trả 30 ngày"
+          },
+          "link": "/delivery-returns"
+        },
+        {
+          "translations": {
+            "en": "Fit advice",
+            "vi": "Tư vấn chọn cỡ"
+          },
+          "link": "/size-guide"
+        },
+        {
+          "translations": {
+            "en": "Secure checkout",
+            "vi": "Thanh toán an toàn"
+          },
+          "link": "/terms"
+        }
+      ]
+    },
+    {
+      "location": "footer_shop",
+      "name": "Fashion Footer Shop",
+      "items": [
+        {
+          "translations": {
+            "en": "Women",
+            "vi": "Nữ"
+          },
+          "category": "women"
+        },
+        {
+          "translations": {
+            "en": "Men",
+            "vi": "Nam"
+          },
+          "category": "men"
+        },
+        {
+          "translations": {
+            "en": "Outerwear",
+            "vi": "Áo khoác"
+          },
+          "category": "outerwear"
+        },
+        {
+          "translations": {
+            "en": "Shoes",
+            "vi": "Giày"
+          },
+          "category": "shoes"
+        },
+        {
+          "translations": {
+            "en": "Bags",
+            "vi": "Túi"
+          },
+          "category": "bags"
+        }
+      ]
+    },
+    {
+      "location": "footer_help",
+      "name": "Fashion Footer Help",
+      "items": [
+        {
+          "translations": {
+            "en": "Size guide",
+            "vi": "Hướng dẫn chọn cỡ"
+          },
+          "link": "/size-guide"
+        },
+        {
+          "translations": {
+            "en": "Delivery & returns",
+            "vi": "Giao hàng & đổi trả"
+          },
+          "link": "/delivery-returns"
+        },
+        {
+          "translations": {
+            "en": "Privacy policy",
+            "vi": "Chính sách bảo mật"
+          },
+          "link": "/privacy-policy"
+        },
+        {
+          "translations": {
+            "en": "Terms of service",
+            "vi": "Điều khoản dịch vụ"
+          },
+          "link": "/terms"
+        }
+      ]
+    },
+    {
+      "location": "footer_about",
+      "name": "Fashion Footer Company",
+      "items": [
+        {
+          "translations": {
+            "en": "Our story",
+            "vi": "Câu chuyện"
+          },
+          "link": "/about"
+        },
+        {
+          "translations": {
+            "en": "Journal",
+            "vi": "Tạp chí"
+          },
+          "link": "/categories/style"
+        }
+      ]
+    },
+    {
+      "location": "product_help",
+      "name": "Fashion Product Help",
+      "items": [
+        {
+          "translations": {
+            "en": "Size guide",
+            "vi": "Hướng dẫn chọn cỡ"
+          },
+          "link": "/size-guide"
+        },
+        {
+          "translations": {
+            "en": "Delivery & returns",
+            "vi": "Giao hàng & đổi trả"
+          },
+          "link": "/delivery-returns"
+        }
+      ]
+    }
+  ]
+}
