@@ -62,6 +62,10 @@ class FrontendServiceProvider extends ServiceProvider
             'lookbook_url' => 'text',
             'story_image' => 'image',
             'story_url' => 'text',
+            'film_video_url' => 'text',
+            'film_poster' => 'image',
+            'film_credit' => 'text',
+            'film_credit_url' => 'text',
         ],
         'fashion_contact' => [
             'phone' => 'text',
@@ -224,6 +228,7 @@ class FrontendServiceProvider extends ServiceProvider
                 ],
             ],
             'lookbook' => [],
+            'film' => [],
             'story' => [],
             'journal' => [
                 'data' => fn (PageBlockModel $block, array $data): array => [

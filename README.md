@@ -4,7 +4,7 @@ An editorial, image-led storefront template for a fashion apparel shop, built on
 
 ## Features
 
-- Homepage assembled from admin-editable blocks: split hero, category tiles, new arrivals rail, lookbook mosaic, sale edit, brand story and journal.
+- Homepage assembled from admin-editable blocks: split hero, category tiles, new arrivals rail, lookbook mosaic, sale edit, brand story, street film and journal.
 - Catalogue with category, size, colour, line, price, sale and stock filters plus sorting.
 - Product page with stacked gallery, colour swatches, size buttons, help links, reviews and related pieces.
 - Cart drawer and cart page, promo codes, guest checkout, order confirmation.
@@ -35,7 +35,7 @@ Set `APP_URL` in `.env` to the address you serve from, so that media URLs resolv
 | What | Where in the admin |
 | --- | --- |
 | Homepage blocks, their headings and texts per language | Customize → Home Page |
-| Hero, lookbook and story images and links | Customize → Homepage hero / Lookbook & story images |
+| Hero, lookbook, film and story media and links | Customize → Homepage hero / Lookbook, film & story |
 | Contact details, default delivery country, social links | Customize → Store contact / Social links |
 | Header menu, announcement bar, service strip, footer columns, product help links | Appearance → Menus (one location each) |
 | Blog sidebar | Customize → Widgets |
@@ -45,7 +45,7 @@ Interface strings live in `resources/lang/{en,vi}/frontend.php`.
 
 ## Demo images
 
-Photographs are CC0; every source is listed in [database/data/fashion-store/images/SOURCES.md](database/data/fashion-store/images/SOURCES.md). All names, prices and contact details in the demo are fictitious.
+Photographs are CC0 and the homepage video is CC BY 3.0 (attribution required); every source, author and licence is listed in [database/data/fashion-store/images/SOURCES.md](database/data/fashion-store/images/SOURCES.md). All names, prices and contact details in the demo are fictitious.
 
 ## Testing
 

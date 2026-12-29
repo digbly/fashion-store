@@ -61,13 +61,13 @@ class DemoSeedSmokeTest extends TestCase
     {
         $this->get('/collections/all?color=Navy')
             ->assertOk()
-            ->assertSee('Ditsy Tea Dress')
-            ->assertDontSee('Cobalt Shell Top');
+            ->assertSee('Navy Tailored Blazer')
+            ->assertDontSee('White Court Heels');
 
         $this->get('/collections/all?size=44')
             ->assertOk()
-            ->assertSee('Tan Leather Brogues')
-            ->assertDontSee('Ditsy Tea Dress');
+            ->assertSee('Tan Chukka Boots')
+            ->assertDontSee('Garden Print Maxi Dress');
     }
 
     public function test_seeding_twice_does_not_duplicate_content(): void
