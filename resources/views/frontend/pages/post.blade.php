@@ -7,7 +7,7 @@
         <header class="shell max-w-4xl py-12 text-center">
             <p class="flex flex-wrap justify-center gap-4">
                 @foreach (($post['categories'] ?? []) as $category)
-                    <a href="{{ $category['url'] ?? '#' }}" class="eyebrow hover:underline">{{ $category['name'] }}</a>
+                    <a href="{{ $category['url'] ?? '#' }}" class="inline-flex min-h-6 items-center eyebrow hover:underline">{{ $category['name'] }}</a>
                 @endforeach
             </p>
             <h1 class="display mt-4 text-4xl leading-tight sm:text-6xl">{{ $post['title'] ?? '' }}</h1>

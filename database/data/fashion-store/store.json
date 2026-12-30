@@ -36,7 +36,7 @@
     "email": "hello@example.com",
     "address": "24 Sample Lane, Demo City",
     "opening_hours": "10:00 – 20:00",
-    "store_country": "US",
+    "store_country": "en:US, vi:VN",
     "social_instagram": "https://www.instagram.com/",
     "social_facebook": "https://www.facebook.com/",
     "social_pinterest": "https://www.pinterest.com/"

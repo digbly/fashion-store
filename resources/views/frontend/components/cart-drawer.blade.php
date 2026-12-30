@@ -1,12 +1,12 @@
 @php
     $items = $cart['items'] ?? [];
 @endphp
-<div x-show="bag" x-cloak class="fixed inset-0 z-50" role="dialog" aria-modal="true" aria-label="{{ __('frontend.cart_title') }}" data-cart-drawer>
+<div x-show="bag" x-cloak x-data="focusTrap('bag')" @keydown.tab="trapTab($event)" tabindex="-1" class="fixed inset-0 z-50 outline-none" role="dialog" aria-modal="true" aria-label="{{ __('frontend.cart_title') }}" data-cart-drawer>
     <div class="absolute inset-0 bg-ink/50" @click="bag = false" aria-hidden="true"></div>
     <aside class="absolute inset-y-0 right-0 flex w-full max-w-md flex-col bg-paper">
         <div class="flex items-center justify-between border-b border-line px-6 py-5">
             <h2 class="display text-2xl">{{ __('frontend.cart_title') }} <span class="text-stone">({{ (int) ($cart['count'] ?? 0) }})</span></h2>
-            <button type="button" class="cursor-pointer text-3xl leading-none" @click="bag = false" aria-label="{{ __('frontend.close') }}">&times;</button>
+            <button type="button" data-autofocus class="inline-flex h-10 w-10 cursor-pointer items-center justify-center text-3xl leading-none" @click="bag = false" aria-label="{{ __('frontend.close') }}">&times;</button>
         </div>
 
         @if ($items === [])
@@ -23,7 +23,7 @@
                             <img src="{{ $item['image']['thumb'] }}" alt="{{ $item['image']['alt'] }}" class="aspect-[3/4] w-full bg-sand object-cover" loading="lazy">
                         </a>
                         <div class="min-w-0 flex-1 text-sm">
-                            <a href="{{ $item['url'] }}" class="font-medium hover:text-clay">{{ $item['name'] }}</a>
+                            <a href="{{ $item['url'] }}" class="inline-flex min-h-6 items-center font-medium hover:text-clay">{{ $item['name'] }}</a>
                             @if ($item['variant_label'])
                                 <p class="mt-1 text-xs text-stone">{{ $item['variant_label'] }}</p>
                             @endif

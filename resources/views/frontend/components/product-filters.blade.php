@@ -78,6 +78,6 @@
         </div>
 
         <button type="submit" class="btn btn-dark w-full">{{ __('frontend.apply') }}</button>
-        <a href="{{ $baseUrl }}" class="block text-center text-xs uppercase tracking-widest text-stone underline">{{ __('frontend.clear_filters') }}</a>
+        <a href="{{ $baseUrl }}" class="inline-flex min-h-6 w-full items-center justify-center text-center text-xs uppercase tracking-widest text-stone underline">{{ __('frontend.clear_filters') }}</a>
     </form>
 </div>

@@ -1,6 +1,6 @@
 @php
     $count = (int) ($cart['count'] ?? 0);
-    $topLink = 'inline-block whitespace-nowrap py-3 text-[11px] font-semibold uppercase tracking-[0.2em] transition-colors hover:text-clay';
+    $topLink = 'inline-block min-w-6 whitespace-nowrap px-1 py-3 text-center text-[11px] font-semibold uppercase tracking-[0.2em] transition-colors hover:text-clay';
     $action = 'inline-flex h-10 cursor-pointer items-center justify-center gap-1.5 px-1.5 hover:text-clay';
 @endphp
 
@@ -9,7 +9,7 @@
         <ul class="shell flex min-h-9 items-center justify-center gap-10 py-2 text-center text-[11px] uppercase tracking-[0.18em]">
             @foreach ($announcementNav as $item)
                 <li @class(['hidden md:block' => ! $loop->first])>
-                    @include('frontend.components.nav-link', ['item' => $item, 'class' => 'hover:underline'])
+                    @include('frontend.components.nav-link', ['item' => $item, 'class' => 'inline-flex min-h-6 items-center px-1 hover:underline'])
                 </li>
             @endforeach
         </ul>
@@ -33,7 +33,7 @@
             @if (count($languages) > 1)
                 <nav class="hidden items-center gap-2 text-[11px] font-semibold uppercase tracking-widest md:flex" aria-label="{{ __('frontend.language') }}">
                     @foreach ($languages as $language)
-                        <a href="{{ $language['url'] }}" hreflang="{{ $language['code'] }}" title="{{ $language['name'] }}" @class(['border-b border-ink' => $language['active'], 'text-stone hover:text-clay' => ! $language['active']])>{{ $language['code'] }}</a>
+                        <a href="{{ $language['url'] }}" hreflang="{{ $language['code'] }}" title="{{ $language['name'] }}" @class(['inline-flex min-h-6 min-w-6 items-center justify-center px-1 border-b border-ink' => $language['active'], 'inline-flex min-h-6 min-w-6 items-center justify-center px-1 text-stone hover:text-clay' => ! $language['active']])>{{ $language['code'] }}</a>
                     @endforeach
                 </nav>
             @endif
@@ -69,7 +69,7 @@
                                             @if (! empty($child['children']))
                                                 <ul class="mt-3 space-y-2">
                                                     @foreach ($child['children'] as $leaf)
-                                                        <li>@include('frontend.components.nav-link', ['item' => $leaf, 'class' => 'text-sm text-stone hover:text-clay'])</li>
+                                                        <li>@include('frontend.components.nav-link', ['item' => $leaf, 'class' => 'inline-flex min-h-6 items-center text-sm text-stone hover:text-clay'])</li>
                                                     @endforeach
                                                 </ul>
                                             @endif
@@ -90,12 +90,12 @@
 </header>
 
 {{-- Mobile navigation drawer (outside the header so it can cover the viewport). --}}
-<div x-show="menu" x-cloak class="fixed inset-0 z-50 lg:hidden" role="dialog" aria-modal="true" aria-label="{{ __('frontend.menu') }}">
+<div x-show="menu" x-cloak x-data="focusTrap('menu')" @keydown.tab="trapTab($event)" tabindex="-1" class="fixed inset-0 z-50 outline-none lg:hidden" role="dialog" aria-modal="true" aria-label="{{ __('frontend.menu') }}">
     <div class="absolute inset-0 bg-ink/50" @click="menu = false" aria-hidden="true"></div>
     <div class="absolute inset-y-0 left-0 flex w-[85vw] max-w-sm flex-col overflow-y-auto bg-paper px-6 py-5">
         <div class="mb-6 flex items-center justify-between">
             <span class="eyebrow">{{ __('frontend.menu') }}</span>
-            <button type="button" class="cursor-pointer text-2xl leading-none" @click="menu = false" aria-label="{{ __('frontend.close') }}">&times;</button>
+            <button type="button" data-autofocus class="inline-flex h-10 w-10 cursor-pointer items-center justify-center text-2xl leading-none" @click="menu = false" aria-label="{{ __('frontend.close') }}">&times;</button>
         </div>
 
         <ul class="divide-y divide-line">
@@ -121,7 +121,7 @@
         @if (count($languages) > 1)
             <div class="mt-8 flex gap-4 text-sm">
                 @foreach ($languages as $language)
-                    <a href="{{ $language['url'] }}" hreflang="{{ $language['code'] }}" @class(['border-b border-ink' => $language['active']])>{{ $language['name'] }}</a>
+                    <a href="{{ $language['url'] }}" hreflang="{{ $language['code'] }}" @class(['inline-flex min-h-6 items-center border-b border-ink' => $language['active'], 'inline-flex min-h-6 items-center' => ! $language['active']])>{{ $language['name'] }}</a>
                 @endforeach
             </div>
         @endif

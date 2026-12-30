@@ -318,7 +318,7 @@ class FrontendServiceProvider extends ServiceProvider
             'hero_cta_url' => '/collections/all',
             'lookbook_url' => '/collections/all',
             'story_url' => '/about',
-            'store_country' => 'US',
+            'store_country' => 'en:US, vi:VN',
         ];
 
         $keys = ['home_page'];

@@ -70,7 +70,7 @@
             <h1 class="display mt-2 text-4xl leading-tight sm:text-5xl">{{ $product['name'] }}</h1>
 
             @if ($reviewCount > 0)
-                <a href="#reviews" class="mt-3 inline-flex items-center gap-2 text-sm text-stone">
+                <a href="#reviews" class="mt-3 inline-flex min-h-6 items-center gap-2 text-sm text-stone">
                     @include('frontend.components.rating', ['rating' => $product['rating_avg']])
                     {{ __('frontend.reviews_count', ['count' => $reviewCount]) }}
                 </a>
@@ -103,7 +103,7 @@
                                 @click="choose({{ $args }})"
                                 :aria-pressed="chosen[{{ $name }}] === {{ $valueJs }}"
                                 class="inline-flex min-w-12 cursor-pointer items-center justify-center gap-2 border px-4 py-2.5 text-sm"
-                                :class="[chosen[{{ $name }}] === {{ $valueJs }} ? 'border-ink bg-white' : 'border-line', available({{ $args }}) ? '' : 'text-stone/50 line-through']"
+                                :class="[chosen[{{ $name }}] === {{ $valueJs }} ? 'border-ink bg-white' : 'border-line', available({{ $args }}) ? '' : 'text-stone line-through']"
                             >
                                 @if ($hex)
                                     <span class="h-4 w-4 rounded-full border border-ink/20" style="background-color: {{ $hex }}" aria-hidden="true"></span>
@@ -136,7 +136,7 @@
             @if (! empty($helpNav))
                 <ul class="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-xs">
                     @foreach ($helpNav as $item)
-                        <li>@include('frontend.components.nav-link', ['item' => $item, 'class' => 'underline underline-offset-4 hover:text-clay'])</li>
+                        <li>@include('frontend.components.nav-link', ['item' => $item, 'class' => 'inline-flex min-h-6 items-center underline underline-offset-4 hover:text-clay'])</li>
                     @endforeach
                 </ul>
             @endif

@@ -16,7 +16,7 @@
             @if (! empty($link['url']))
                 <a href="{{ $link['url'] }}" @if (! empty($link['active'])) aria-current="page" @endif @if ($aria) aria-label="{{ $aria }}" @endif class="inline-flex h-10 min-w-10 items-center justify-center border px-3 text-sm {{ ! empty($link['active']) ? 'border-ink bg-ink text-paper' : 'border-line hover:border-ink' }}">{{ $label }}</a>
             @else
-                <span class="inline-flex h-10 min-w-10 items-center justify-center border border-line px-3 text-sm text-stone/50">{{ $label }}</span>
+                <span class="inline-flex h-10 min-w-10 items-center justify-center border border-line px-3 text-sm text-stone">{{ $label }}</span>
             @endif
         @endforeach
     </nav>

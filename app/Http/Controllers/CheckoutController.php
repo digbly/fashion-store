@@ -7,6 +7,8 @@ use App\Support\Price;
 use Illuminate\Contracts\View\View;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
+use Illuminate\Support\Facades\Lang;
+use Illuminate\Support\Str;
 use Modules\Ecommerce\Enums\OrderStatus;
 use Modules\Ecommerce\Models\Order;
 use Modules\Ecommerce\Payments\PaymentManager;
@@ -130,9 +132,57 @@ class CheckoutController extends FrontendController
         ]);
     }
 
+    /**
+     * Resolve the default delivery country for the active storefront locale.
+     *
+     * The admin-editable `store_country` setting accepts either a single
+     * 2-letter code (used for every language) or per-language pairs such as
+     * `en:US, vi:VN`.
+     */
     protected function storeCountry(): string
     {
-        return strtoupper((string) (theme_setting('store_country') ?: 'US'));
+        $configured = trim((string) theme_setting('store_country'));
+
+        if ($configured === '') {
+            return 'US';
+        }
+
+        if (str_contains($configured, ':')) {
+            $countries = [];
+
+            foreach (preg_split('/[,;]+/', $configured) ?: [] as $pair) {
+                [$code, $country] = array_pad(explode(':', $pair, 2), 2, '');
+                $code = strtolower(trim($code));
+                $country = strtoupper(trim($country));
+
+                if (preg_match('/^[a-z]{2,3}(?:[-_][a-z]{2,4})?$/', $code) && preg_match('/^[A-Z]{2,3}$/', $country)) {
+                    $countries[$code] = $country;
+                }
+            }
+
+            if ($countries !== []) {
+                $locale = strtolower(str_replace('_', '-', app()->getLocale()));
+                $language = strtolower(substr($locale, 0, 2));
+
+                return $countries[$locale]
+                    ?? $countries[$language]
+                    ?? $countries['en']
+                    ?? reset($countries);
+            }
+        }
+
+        return preg_match('/^[A-Za-z]{2,3}$/', $configured) ? strtoupper($configured) : 'US';
+    }
+
+    /**
+     * Translate the seeded shipping-rate name while keeping admin-defined
+     * names that have no translation key intact.
+     */
+    protected function shippingRateName(string $name): string
+    {
+        $key = 'frontend.shipping_rate_'.Str::slug($name, '_');
+
+        return Lang::has($key) ? (string) __($key) : $name;
     }
 
     /**
@@ -220,7 +270,7 @@ class CheckoutController extends FrontendController
 
                 return [
                     'id' => $rate->getKey(),
-                    'name' => $rate->name,
+                    'name' => $this->shippingRateName((string) $rate->name),
                     'type' => $rate->type,
                     'amount' => $amount,
                     'amount_formatted' => Price::format($amount, $currency),

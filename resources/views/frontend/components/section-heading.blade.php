@@ -8,6 +8,6 @@
         @endif
     </div>
     @if (! empty($url))
-        <a href="{{ $url }}" class="link-underline text-[11px] font-semibold uppercase tracking-[0.2em]">{{ __('frontend.view_all') }}</a>
+        <a href="{{ $url }}" class="link-underline inline-flex min-h-6 items-center text-[11px] font-semibold uppercase tracking-[0.2em]">{{ __('frontend.view_all') }}</a>
     @endif
 </div>

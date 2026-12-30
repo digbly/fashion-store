@@ -7,7 +7,7 @@
     <div class="pt-4">
         <p class="flex flex-wrap items-center gap-3">
             @foreach (($post['categories'] ?? []) as $category)
-                <a href="{{ $category['url'] ?? '#' }}" class="eyebrow hover:underline">{{ $category['name'] }}</a>
+                <a href="{{ $category['url'] ?? '#' }}" class="inline-flex min-h-6 items-center eyebrow hover:underline">{{ $category['name'] }}</a>
             @endforeach
             @if (! empty($post['created_at']))
                 <time datetime="{{ $post['created_at'] }}" class="text-xs text-stone">{{ \Illuminate\Support\Carbon::parse($post['created_at'])->translatedFormat('j M Y') }}</time>

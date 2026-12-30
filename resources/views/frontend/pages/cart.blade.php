@@ -33,12 +33,12 @@
                                         @method('PATCH')
                                         <label for="qty-{{ $item['variant_id'] }}" class="sr-only">{{ __('frontend.quantity') }}</label>
                                         <input id="qty-{{ $item['variant_id'] }}" type="number" name="quantity" min="0" max="99" value="{{ $item['quantity'] }}" class="field !w-20 !py-2 text-center">
-                                        <button type="submit" class="link-underline cursor-pointer text-xs">{{ __('frontend.update_cart') }}</button>
+                                        <button type="submit" class="link-underline inline-flex min-h-6 cursor-pointer items-center px-1 text-xs">{{ __('frontend.update_cart') }}</button>
                                     </form>
                                     <form action="{{ home_url('cart/items/'.$item['variant_id']) }}" method="POST">
                                         @csrf
                                         @method('DELETE')
-                                        <button type="submit" class="cursor-pointer text-xs text-stone underline hover:text-clay">{{ __('frontend.remove') }}</button>
+                                        <button type="submit" class="inline-flex min-h-6 cursor-pointer items-center px-1 text-xs text-stone underline hover:text-clay">{{ __('frontend.remove') }}</button>
                                     </form>
                                 </div>
                             </div>
@@ -54,7 +54,7 @@
                             @csrf
                             @method('DELETE')
                             <span class="font-semibold">{{ $cartSummary['coupon_code'] }}</span>
-                            <button type="submit" class="cursor-pointer text-xs underline">{{ __('frontend.remove') }}</button>
+                            <button type="submit" class="inline-flex min-h-6 cursor-pointer items-center px-1 text-xs underline">{{ __('frontend.remove') }}</button>
                         </form>
                     @else
                         <form action="{{ home_url('cart/coupon') }}" method="POST" class="mb-5 flex gap-2">
@@ -70,7 +70,7 @@
 
                     @include('frontend.components.totals', ['summary' => $cartSummary])
                     <a href="{{ home_url('checkout') }}" class="btn btn-dark mt-6 w-full">{{ __('frontend.proceed_to_checkout') }}</a>
-                    <a href="{{ home_url('collections/all') }}" class="mt-4 block text-center text-xs underline">{{ __('frontend.continue_shopping') }}</a>
+                    <a href="{{ home_url('collections/all') }}" class="mt-4 inline-flex min-h-6 w-full items-center justify-center px-2 text-center text-xs underline">{{ __('frontend.continue_shopping') }}</a>
                 </aside>
             </div>
         @endif

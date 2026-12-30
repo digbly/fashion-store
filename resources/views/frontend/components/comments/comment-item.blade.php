@@ -6,7 +6,7 @@
     </p>
     <p class="mt-1 whitespace-pre-line text-sm leading-7 text-ink/80">{{ $comment['content'] ?? '' }}</p>
     <details class="mt-2">
-        <summary class="cursor-pointer text-[11px] font-semibold uppercase tracking-widest text-clay">{{ __('frontend.reply') }}</summary>
+        <summary class="inline-flex min-h-6 cursor-pointer items-center text-[11px] font-semibold uppercase tracking-widest text-clay">{{ __('frontend.reply') }}</summary>
         <div class="mt-4">
             @include('frontend.components.comments.comment-form', ['postId' => $postId, 'parentId' => $comment['id'] ?? null])
         </div>

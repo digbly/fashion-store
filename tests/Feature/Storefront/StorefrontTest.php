@@ -3,6 +3,7 @@
 namespace Tests\Feature\Storefront;
 
 use Digbly\Core\Facades\Setting;
+use Digbly\Core\Models\Language;
 use Digbly\Core\Models\Pages\Page;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Modules\Ecommerce\Models\Cart;
@@ -87,8 +88,8 @@ class StorefrontTest extends TestCase
         $cod->translations()->create(['locale' => 'en', 'name' => 'Cash on delivery']);
 
         $zone = ShippingZone::query()->create([
-            'name' => 'United States',
-            'countries' => ['US'],
+            'name' => 'United States and Vietnam',
+            'countries' => ['US', 'VN'],
             'regions' => null,
             'is_active' => true,
             'position' => 0,
@@ -96,7 +97,7 @@ class StorefrontTest extends TestCase
 
         $rate = ShippingRate::query()->create([
             'zone_id' => $zone->id,
-            'name' => 'Standard',
+            'name' => 'Standard delivery',
             'type' => ShippingRate::TYPE_FLAT,
             'price' => 3000,
             'is_active' => true,
@@ -230,6 +231,42 @@ class StorefrontTest extends TestCase
             ->assertViewIs('frontend.pages.order-success')
             ->assertSee($order->number)
             ->assertSee('Nguyen Van A');
+    }
+
+    public function test_checkout_localizes_shipping_rate_and_default_country_per_locale(): void
+    {
+        [$product, $variant] = $this->makeProduct('sony-tv', 19000, 22000, 5);
+        [$method, $rate] = $this->seedPaymentAndShipping();
+
+        ShippingRate::query()->create([
+            'zone_id' => $rate->zone_id,
+            'name' => 'Free delivery',
+            'type' => ShippingRate::TYPE_FREE,
+            'price' => 0,
+            'is_active' => true,
+            'position' => 1,
+        ]);
+
+        Language::query()->firstOrCreate(['code' => 'en'], ['name' => 'English', 'is_default' => true]);
+        Language::query()->firstOrCreate(['code' => 'vi'], ['name' => 'Tiếng Việt', 'is_default' => false]);
+        Setting::set('multiple_language', 'prefix');
+        theme_setting()->set('store_country', 'en:US, vi:VN');
+
+        $this->post('/cart/items', ['variant_id' => $variant->id, 'quantity' => 1]);
+
+        $this->get('/checkout')
+            ->assertOk()
+            ->assertSee('Standard delivery')
+            ->assertSee('name="shipping_country" value="US"', false)
+            ->assertSee('name="shipping_rate_id" value="'.$rate->id.'"', false);
+
+        $this->get('/vi/checkout')
+            ->assertOk()
+            ->assertSee('Giao hàng tiêu chuẩn')
+            ->assertSee('Miễn phí giao hàng')
+            ->assertSee('name="shipping_country" value="VN"', false)
+            ->assertDontSee('Standard delivery')
+            ->assertSee('name="shipping_rate_id" value="'.$rate->id.'"', false);
     }
 
     public function test_home_blocks_render_dynamic_storefront_content(): void

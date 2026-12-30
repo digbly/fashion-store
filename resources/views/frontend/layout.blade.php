@@ -26,7 +26,7 @@
                         <div role="{{ $type === 'success' ? 'status' : 'alert' }}" class="flex flex-wrap items-center justify-between gap-3 border-l-2 bg-white px-5 py-3 text-sm {{ $type === 'success' ? 'border-ink' : 'border-clay text-clay-dark' }}">
                             <span>{{ $flash[$type] }}</span>
                             @if ($type === 'success' && ($cart['count'] ?? 0) > 0)
-                                <a href="{{ home_url('cart') }}" class="link-underline text-xs font-semibold uppercase tracking-widest">{{ __('frontend.view_cart') }}</a>
+                                <a href="{{ home_url('cart') }}" class="link-underline inline-flex min-h-6 items-center text-xs font-semibold uppercase tracking-widest">{{ __('frontend.view_cart') }}</a>
                             @endif
                         </div>
                     </div>
