@@ -1,5 +1,6 @@
 @import "tailwindcss" source(none);
 @source "../views/frontend";
+@source "../views/auth";
 @source "../views/errors";
 
 [x-cloak] {

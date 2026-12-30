@@ -90,6 +90,7 @@ class FrontendServiceProvider extends ServiceProvider
 
     public function boot(): void
     {
+        $this->registerAuthViews();
         $this->registerSidebars();
         $this->registerWidgets();
         $this->registerNavLocations();
@@ -99,6 +100,17 @@ class FrontendServiceProvider extends ServiceProvider
         $this->registerThemeSettings();
         $this->registerCustomizePanels();
         $this->registerViewComposer();
+    }
+
+    /**
+     * Theme-owned overrides for the core auth screens. Prepending the path
+     * makes the storefront's `auth::` views win over the vendor package.
+     */
+    protected function registerAuthViews(): void
+    {
+        if (is_dir(resource_path('views/auth'))) {
+            view()->prependNamespace('auth', resource_path('views/auth'));
+        }
     }
 
     /**

@@ -5,6 +5,8 @@ return [
     'email' => ':attribute phải là địa chỉ email hợp lệ.',
     'string' => ':attribute phải là chuỗi ký tự.',
     'integer' => ':attribute phải là số nguyên.',
+    'confirmed' => ':attribute không khớp với phần xác nhận.',
+    'unique' => ':attribute đã được sử dụng.',
     'max' => [
         'string' => ':attribute không được dài quá :max ký tự.',
         'numeric' => ':attribute không được lớn hơn :max.',
@@ -18,6 +20,8 @@ return [
     'attributes' => [
         'name' => 'họ tên',
         'email' => 'email',
+        'password' => 'mật khẩu',
+        'password_confirmation' => 'xác nhận mật khẩu',
         'content' => 'nội dung',
         'rating' => 'điểm đánh giá',
         'title' => 'tiêu đề',

@@ -43,7 +43,7 @@
             </button>
 
             @if (Route::has('login'))
-                <a href="{{ route('login') }}" class="{{ $action }} !hidden sm:!inline-flex" aria-label="{{ __('frontend.login') }}">
+                <a href="{{ home_url('login') }}" class="{{ $action }} !hidden sm:!inline-flex" aria-label="{{ __('frontend.login') }}">
                     <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 15-5 16 0"/></svg>
                 </a>
             @endif
@@ -127,7 +127,7 @@
         @endif
 
         @if (Route::has('login'))
-            <a href="{{ route('login') }}" class="btn btn-line mt-6">{{ __('frontend.login') }}</a>
+            <a href="{{ home_url('login') }}" class="btn btn-line mt-6">{{ __('frontend.login') }}</a>
         @endif
     </div>
 </div>
