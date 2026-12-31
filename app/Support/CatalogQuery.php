@@ -90,6 +90,24 @@ class CatalogQuery
         return $query;
     }
 
+    /**
+     * Return a clean URL without empty filter parameters, or null when the
+     * current query string is already canonical.
+     */
+    public function canonicalUrl(Request $request): ?string
+    {
+        $query = $request->query();
+        $clean = array_filter($query, static fn (mixed $value): bool => $value !== null && ! (is_string($value) && trim($value) === ''));
+
+        if (count($clean) === count($query)) {
+            return null;
+        }
+
+        $queryString = http_build_query($clean);
+
+        return $request->url().($queryString !== '' ? '?'.$queryString : '');
+    }
+
     public function paginate(Request $request, ?string $categorySlug = null, int $perPage = 12): LengthAwarePaginator
     {
         return $this->query($request, $categorySlug)

@@ -81,6 +81,27 @@ class DemoSeedSmokeTest extends TestCase
         $this->assertSame($media, MediaItem::query()->count());
     }
 
+    public function test_mobile_drawer_controls_have_distinct_labels_in_both_languages(): void
+    {
+        $this->get('/')
+            ->assertOk()
+            ->assertSee('data-open-label="Open menu"', false)
+            ->assertSee('data-close-label="Close menu"', false)
+            ->assertSee('data-expand-label="Expand menu: Women"', false)
+            ->assertSee('data-collapse-label="Collapse menu: Women"', false)
+            ->assertSee(':aria-expanded="menu"', false)
+            ->assertSee(':aria-expanded="open"', false)
+            ->assertDontSee('aria-label="Toggle menu"', false);
+
+        $this->get('/vi')
+            ->assertOk()
+            ->assertSee('data-open-label="Mở menu"', false)
+            ->assertSee('data-close-label="Đóng menu"', false)
+            ->assertSee('data-expand-label="Mở rộng menu: Nữ"', false)
+            ->assertSee('data-collapse-label="Thu gọn menu: Nữ"', false)
+            ->assertDontSee('aria-label="Đóng/mở menu"', false);
+    }
+
     public function test_admin_can_edit_storefront_settings(): void
     {
         $admin = User::factory()->create(['is_super_admin' => true]);

@@ -23,8 +23,12 @@ class ProductController extends FrontendController
     /**
      * All products with filters and sorting.
      */
-    public function index(Request $request): View
+    public function index(Request $request): View|RedirectResponse
     {
+        if ($canonical = $this->catalog->canonicalUrl($request)) {
+            return redirect()->to($canonical);
+        }
+
         return $this->renderCatalog($request, null);
     }
 

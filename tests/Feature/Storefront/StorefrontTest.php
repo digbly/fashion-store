@@ -337,4 +337,43 @@ class StorefrontTest extends TestCase
             ->assertViewIs('frontend.pages.product')
             ->assertSee('Tivi tiếng Việt');
     }
+
+    public function test_catalogue_filters_omit_empty_parameters_and_keep_pagination_clean(): void
+    {
+        $this->makeProduct('cheap-tee', 3000, 0, 10);
+        $this->makeProduct('expensive-coat', 20000, 0, 10);
+        config(['frontend.per_page' => 1]);
+
+        $this->get('/collections/all?sort=price_asc&q=&category=&size=&color=&brand=&min_price=&max_price=')
+            ->assertRedirect(url('/collections/all?sort=price_asc'));
+
+        $this->get('/collections/all?sort=price_asc')
+            ->assertOk()
+            ->assertSee('Sony Bravia cheap-tee')
+            ->assertSee('sort=price_asc&amp;page=2', false)
+            ->assertDontSee('q=&amp;', false);
+
+        $this->get('/collections/all?sort=&size=')
+            ->assertRedirect(url('/collections/all'));
+
+        Setting::set('multiple_language', 'prefix');
+
+        $this->get('/vi/collections/all?sort=price_desc&q=&sale=')
+            ->assertRedirect(url('/vi/collections/all?sort=price_desc'));
+    }
+
+    public function test_search_empty_state_uses_search_specific_copy(): void
+    {
+        $this->get('/search?q=zzzzzzzz')
+            ->assertOk()
+            ->assertSee('No products matched your search.')
+            ->assertDontSee('Nothing matched your filters.');
+
+        Setting::set('multiple_language', 'prefix');
+
+        $this->get('/vi/search?q=zzzzzzzz')
+            ->assertOk()
+            ->assertSee('Không có sản phẩm phù hợp với tìm kiếm.')
+            ->assertDontSee('Không có sản phẩm phù hợp.');
+    }
 }

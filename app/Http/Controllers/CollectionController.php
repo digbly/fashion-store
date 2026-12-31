@@ -6,6 +6,7 @@ use App\Support\CatalogQuery;
 use App\Support\CategoryPresenter;
 use Illuminate\Contracts\View\View;
 use Illuminate\Database\Eloquent\Builder;
+use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
 use Modules\Ecommerce\Models\Category;
 
@@ -16,7 +17,7 @@ class CollectionController extends FrontendController
     /**
      * `/collections/all` lists every published product.
      */
-    public function all(Request $request): View
+    public function all(Request $request): View|RedirectResponse
     {
         return app(ProductController::class)->index($request);
     }
@@ -24,8 +25,12 @@ class CollectionController extends FrontendController
     /**
      * A product category with its products and filters.
      */
-    public function show(string $slug, Request $request): View
+    public function show(string $slug, Request $request): View|RedirectResponse
     {
+        if ($canonical = $this->catalog->canonicalUrl($request)) {
+            return redirect()->to($canonical);
+        }
+
         $category = Category::query()
             ->with('translations')
             ->whereHas('translations', fn (Builder $builder) => $builder->where('slug', $slug))

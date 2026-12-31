@@ -1,7 +1,21 @@
-<div x-data="{ open: false }">
+<div x-data="{
+    open: false,
+    submitFilters(event) {
+        const params = new URLSearchParams();
+        new FormData(event.target).forEach((value, key) => {
+            const text = typeof value === 'string' ? value.trim() : '';
+            if (text !== '') {
+                params.append(key, text);
+            }
+        });
+        const url = new URL(event.target.action, window.location.origin);
+        url.search = params.toString();
+        window.location.assign(url.toString());
+    },
+}">
     <button type="button" class="btn btn-line w-full lg:hidden" @click="open = ! open" :aria-expanded="open" aria-controls="product-filters">{{ __('frontend.filter_products') }}</button>
 
-    <form id="product-filters" action="{{ home_url('collections/all') }}" method="GET" class="mt-5 hidden space-y-6 lg:mt-0 lg:block" :class="{ '!block': open }">
+    <form id="product-filters" action="{{ home_url('collections/all') }}" method="GET" class="mt-5 hidden space-y-6 lg:mt-0 lg:block" :class="{ '!block': open }" @submit.prevent="submitFilters($event)">
         <div>
             <label for="filter-sort" class="field-label">{{ __('frontend.sort_by') }}</label>
             <select id="filter-sort" name="sort" class="field">

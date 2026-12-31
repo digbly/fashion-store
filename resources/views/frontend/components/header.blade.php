@@ -19,7 +19,7 @@
 <header class="sticky top-0 z-40 border-b border-line bg-paper/95 backdrop-blur">
     <div class="shell grid min-h-[72px] grid-cols-[1fr_auto_1fr] items-center gap-3">
         <div class="flex items-center">
-            <button type="button" class="{{ $action }} -ml-1.5 lg:hidden" @click="menu = true" :aria-expanded="menu" aria-label="{{ __('frontend.toggle_menu') }}">
+            <button type="button" class="{{ $action }} -ml-1.5 lg:hidden" @click="menu = true" :aria-expanded="menu" aria-controls="mobile-menu" :aria-label="menu ? $el.dataset.closeLabel : $el.dataset.openLabel" data-open-label="{{ __('frontend.open_menu') }}" data-close-label="{{ __('frontend.close_menu') }}">
                 <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M3 7h18M3 12h12M3 17h18"/></svg>
             </button>
 
@@ -90,7 +90,7 @@
 </header>
 
 {{-- Mobile navigation drawer (outside the header so it can cover the viewport). --}}
-<div x-show="menu" x-cloak x-data="focusTrap('menu')" @keydown.tab="trapTab($event)" tabindex="-1" class="fixed inset-0 z-50 outline-none lg:hidden" role="dialog" aria-modal="true" aria-label="{{ __('frontend.menu') }}">
+<div x-show="menu" x-cloak x-data="focusTrap('menu')" @keydown.tab="trapTab($event)" tabindex="-1" id="mobile-menu" class="fixed inset-0 z-50 outline-none lg:hidden" role="dialog" aria-modal="true" aria-label="{{ __('frontend.menu') }}">
     <div class="absolute inset-0 bg-ink/50" @click="menu = false" aria-hidden="true"></div>
     <div class="absolute inset-y-0 left-0 flex w-[85vw] max-w-sm flex-col overflow-y-auto bg-paper px-6 py-5">
         <div class="mb-6 flex items-center justify-between">
@@ -104,7 +104,7 @@
                     <div class="flex items-center justify-between gap-3">
                         @include('frontend.components.nav-link', ['item' => $item, 'class' => 'display text-2xl'])
                         @if (! empty($item['children']))
-                            <button type="button" class="h-9 w-9 cursor-pointer text-xl" @click="open = ! open" :aria-expanded="open" aria-label="{{ __('frontend.toggle_menu') }}: {{ $item['label'] }}" x-text="open ? '−' : '+'">+</button>
+                            <button type="button" class="h-9 w-9 cursor-pointer text-xl" @click="open = ! open" :aria-expanded="open" :aria-label="open ? $el.dataset.collapseLabel : $el.dataset.expandLabel" data-expand-label="{{ __('frontend.expand_menu') }}: {{ $item['label'] }}" data-collapse-label="{{ __('frontend.collapse_menu') }}: {{ $item['label'] }}" x-text="open ? '−' : '+'">+</button>
                         @endif
                     </div>
                     @if (! empty($item['children']))

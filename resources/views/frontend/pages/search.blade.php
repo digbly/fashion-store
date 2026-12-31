@@ -15,7 +15,7 @@
             <section class="mt-12">
                 <h2 class="display mb-6 text-3xl">{{ __('frontend.products') }} <span class="text-stone">({{ $products['total'] }})</span></h2>
                 @if (empty($products['data']))
-                    <p class="text-sm text-stone">{{ __('frontend.no_products_found') }}</p>
+                    <p class="text-sm text-stone">{{ __('frontend.no_search_products') }}</p>
                 @else
                     @include('frontend.components.product-grid', ['products' => $products['data']])
                     @include('frontend.components.pagination', ['paginator' => $products])
